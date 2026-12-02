@@ -1,13 +1,56 @@
 {
-  "generatedAt": "2026-12-02T11:39:32.360945+00:00",
+  "generatedAt": "2026-12-02T23:30:52.467796+00:00",
   "regions": {
     "global": {
       "name": "Global",
       "stories": [
         {
           "id": "global-1",
-          "neutralHeadline": "Takeaways from North Korean leader Kim's first state visit in China",
-          "neutralSummary": "Takeaways from North Korean leader Kim's first state visit in China&nbsp;&nbsp;ReutersChina and North Korea draw closer as Xi and Kim agree to deepen cooperation&nbsp;&nbsp;NPRWeeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters&nbsp;&nbsp;CNN",
+          "neutralHeadline": "Germany embassy damaged as Russia pounds Ukraine, killing 19",
+          "neutralSummary": "Germany embassy damaged as Russia pounds Ukraine, killing 19&nbsp;&nbsp;ReutersGerman embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say&nbsp;&nbsp;BBCRussian attacks across Ukraine kill at least 17, including eight in Kyiv&nbsp;&nbsp;Al JazeeraUkraine: Downed Russ",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+              "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "center",
+              "tone": "pessimistic",
+              "source": "Reuters",
+              "initials": "R",
+              "domain": "news.google.com",
+              "headline": "Germany embassy damaged as Russia pounds Ukraine, killing 19",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEJOTXhnOWprb0w3TVFVQk04UEJNdnVLSExIVnJSOGRBMEZQTW1qUVdqQXc1MFFJYjIxWEZiZGppUXFFYXg5aE5zODliT0NhWjRkNWIyLWlsU0NoYk1Bdy1uVnNDeWx1dU1ERFpEVS03UEpwZXIzb0FPUUwtb1pKcFdpUEllQUMxNkdCQVJfSkxsdFUwbzZkU3NRdHFlakt5TjJqNEpsSXNGUldpZFFVOEpKcWpabXlvc3VBOXdIVQ?oc=5"
+            },
+            {
+              "political": "center",
+              "tone": "pessimistic",
+              "source": "France 24",
+              "initials": "F24",
+              "domain": "france24.com",
+              "headline": "Russian strikes kill at least two dozen across Ukraine, damage German embassy in Kyiv",
+              "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Fox News",
+              "initials": "FN",
+              "domain": "foxnews.com",
+              "headline": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+              "url": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy"
+            }
+          ]
+        },
+        {
+          "id": "global-2",
+          "neutralHeadline": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+          "neutralSummary": "Trip underscores importance of Beijing-Pyongyang relationship, with two leaders discussing ‘issues of common concern’Xi Jinping and Kim Jong-un have held talks in Beijing, hours after the North Korean leader arrived in China’s capital on a surprise state visit that reflects his deepening relationshi",
           "versions": [
             {
               "political": "left",
@@ -26,15 +69,22 @@
               "domain": "bbc.co.uk",
               "headline": "North Korea and China pledged closer ties in Kim's first state visit",
               "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
-            },
+            }
+          ]
+        },
+        {
+          "id": "global-3",
+          "neutralHeadline": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
+          "neutralSummary": "Israeli opposition leader Gadi Eisenkot faced a fresh obstacle Wednesday in his bid to unseat Benjamin Netanyahu after key ally Naftali Bennett ruled out backing a minority government reliant on the largest Arab party. The ultimatum threatens to derail coalition talks as a Sunday deadline approaches",
+          "versions": [
             {
-              "political": "center",
+              "political": "left",
               "tone": "neutral",
-              "source": "Reuters",
-              "initials": "R",
-              "domain": "news.google.com",
-              "headline": "Takeaways from North Korean leader Kim's first state visit in China",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTAyWjhCMjJkYkJVVTR3Skl5d3RSWkRKZ09qRXd6RTlrUWZMWC1XQnNZa2NTaU5Md3F1bU90Q3luaDZkTGExT2pnLXcyUW5nNFo5enVodm9vNnJFVjBTV0xXZHlmaVlOWUo4Qm0zbEhtc2d3ZlJRc2l6Vl83UmRqbkloNXN4UzhSQ3R3Q2YzN1FZUllIbGJqLVBiOGZVbGticEhsRFpGNHptUQ?oc=5"
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Israel's Eisenkot Nears Government Deal That Could Oust Netanyahu",
+              "url": "https://www.huffpost.com/entry/israels-gadi-eisenkot-closer-ousting-netanyahu-after-striking-coalition-deals_n_6b0eef6be4b075a289b585c0"
             },
             {
               "political": "center",
@@ -42,15 +92,40 @@
               "source": "France 24",
               "initials": "F24",
               "domain": "france24.com",
-              "headline": "Xi says China and North Korea reached 'important' agreements during Kim's state visit",
-              "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
+              "headline": "Eisenkot ally threatens bid to oust Netanyahu over Arab party support",
+              "url": "https://www.france24.com/en/middle-east/20261202-eisenkot-ally-threatens-bid-to-oust-netanyahu-over-arab-party-support"
             }
           ]
         },
         {
-          "id": "global-2",
-          "neutralHeadline": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
-          "neutralSummary": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges&nbsp;&nbsp;AP NewsSee more headlines & perspectives on Google News",
+          "id": "global-4",
+          "neutralHeadline": "Paraguay Arrests Former First Lady While Investigating Bank Collapse That Toppled Husband",
+          "neutralSummary": "Leticia Ocampos was arrested Tuesday on suspicion of money laundering and illicit enrichment, in a case that cost her husband the presidency.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Paraguay Arrests Former First Lady While Investigating Bank Collapse That Toppled Husband",
+              "url": "https://www.huffpost.com/entry/paraguay-arrests-former-first-lady-in-bank-collapse-probe_n_6b0f6488e4b0d91a18064ca4"
+            },
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+              "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "global-5",
+          "neutralHeadline": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+          "neutralSummary": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian&nbsp;&nbsp;AP NewsPope Leo condemns attacks on Palestinian churches in West Bank as ‘racist’&nbsp;&nbsp;CNNIsraeli troops demolish six settler outposts, military says, in rare West Bank crackdown&nbsp;&nbsp;Reut",
           "versions": [
             {
               "political": "left",
@@ -67,22 +142,13 @@
               "source": "AP",
               "initials": "AP",
               "domain": "news.google.com",
-              "headline": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHl6SXVzOGFSOWhPQmNfNHVLZlpTcE4wOHZVR1VyTmNVODFvaF91eDVncG5FZ3lWd0xNaGpaS1Y2aHlJSzh6aFhMZ1ZkSU5RNnVxUUZaSlJiVjJUVG1CcG4zcVNTN0xNNDUxaDFRT1ZuX25JOEhURDladlBqVWRrU1JjcW5vV2pvUmhwcEdSbEFoaFlVNFI4TEZ6ejVmU1JCNGc?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "France 24",
-              "initials": "F24",
-              "domain": "france24.com",
-              "headline": "Pope condemns 'racist' Israeli settler attacks on Christian churches in occupied West Bank",
-              "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports"
+              "headline": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeE1ISmxjbTVxUmpPTk9LNUtFNFNxSm5CRFRWOTRDZ0xFdEtZZFEtZ1NsZlBPX1dZbC1DTjRScnRJelRQdHBmQ2I2OGlFVXdNZklscWkxUk0zdkRJNmFOZ0R5cm16T0sySm56WjNuS05BTFpicEVtMlpDMXh6YUdsNXQ5OWFBaEZSdWIyN2hUNkEtaFJI?oc=5"
             }
           ]
         },
         {
-          "id": "global-3",
+          "id": "global-6",
           "neutralHeadline": "Israel Committed War Crimes Of Murder And Forcible Transfer In Lebanon, U.N. Investigation Says",
           "neutralSummary": "The Israeli ambassador to the U.N. in Geneva called the report “nothing more than an Ode to Hezbollah and should disturb all democratic countries”.",
           "versions": [
@@ -103,22 +169,38 @@
               "domain": "npr.org",
               "headline": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
               "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "news.google.com",
-              "headline": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NHdYQzRfaU9pQUh1WklIOGt3aGt6VVhsRXhmaUpnOEQzNi1HRjFiSlE0ZTF6MEdzV1YzTnN5YktTZ2ZReExiNUlFMXdVVURyN0s1LVFfMjhybm8?oc=5"
             }
           ]
         },
         {
-          "id": "global-4",
-          "neutralHeadline": "World remembers legendary investor Warren Buffett after his death at 96",
-          "neutralSummary": "Warren Buffett's death is drawing reaction from the business and philanthropy worlds, as well as friends and family from the Berkshire Hathaway legend's Nebraska hometown. He died Tuesday at age 96. Shortly after his company announced his passing, the internet was flooded with tributes from business",
+          "id": "global-7",
+          "neutralHeadline": "Rubio warns Ukraine war risks spreading into other countries",
+          "neutralSummary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "Rubio warns Ukraine war risks spreading into other countries",
+              "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "Washington Post",
+              "initials": "WP",
+              "domain": "news.google.com",
+              "headline": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "global-8",
+          "neutralHeadline": "Over 100 feared dead on migrant boat off Mauritania",
+          "neutralSummary": "In tonight's edition, more than 100 people are thought to have died in another migrant boat incident off the coast of Mauritania. Also, the latest finding of a report looking at governance says that although some aspects of the quality of life of countries on the continent are up, there have been sh",
           "versions": [
             {
               "political": "left",
@@ -126,42 +208,8 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-              "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "France 24",
-              "initials": "F24",
-              "domain": "france24.com",
-              "headline": "World remembers legendary investor Warren Buffett after his death at 96",
-              "url": "https://www.france24.com/en/video/20261202-world-remembers-legendary-investor-warren-buffett-after-his-death-at-96"
-            }
-          ]
-        },
-        {
-          "id": "global-5",
-          "neutralHeadline": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge",
-          "neutralSummary": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge&nbsp;&nbsp;DW.comAfter 36 years together, Kyiv couple's final journey ends in Russian strike&nbsp;&nbsp;ReutersUkraine war briefing: Rare Russian daylight barrage an attempt to ‘break’ Ukraine, Zelenskyy says&nbsp",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "DW.com",
-              "initials": "D",
-              "domain": "news.google.com",
-              "headline": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFl6aWhvdFlpaU9sUTFxOVhqc19KQk1ENFdWSXVZdHpzVmMzbXJ0S3dST1NYd01MZ0JXNXpYdlZzTll6dU9FSnZMTkZ3WklGcVliUkNLY3ZjQnUwbzJtYmhYb3J6dy0tT0FnaXZIQ0ZkejlZeG5nYXNuY2xualV5ZHZ1NVpYOENhbkhrMEtDWDZPUzNpeWN4eFotMWNhZ2FLUmZWTm53Vi1aUHlNeXlDZmY5MjBfT3BuSWfSAboBQVVfeXFMTVByZ0kxenlRNV9uMUVHZnJoU2dQSmNwbVNKcWJVcVhEQ1Y1ZlFsbExTaWFyczI4OHMtM3VBWmVKR2Y2b2FrbnpneEZMN3NLOFZOSTAySTdaRUhOVGpXZnowaHFwQVN6MmZWcjVmVlpXcmtYeTFtUUtoNUE2YjNMTk1aQzJqUXdLcHJ1MGd1S1FPWEVfeWNWaGNOR1l5UkdNQ2liaHhVU3hvX1hOTC0wRzNCeUtjZkEyZVFR?oc=5"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Al Jazeera",
-              "initials": "AJ",
-              "domain": "aljazeera.com",
-              "headline": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-              "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+              "headline": "Confusion as hundreds feared dead in boat incident off Mauritania",
+              "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
             },
             {
               "political": "center",
@@ -169,90 +217,15 @@
               "source": "France 24",
               "initials": "F24",
               "domain": "france24.com",
-              "headline": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
-              "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say"
-            }
-          ]
-        },
-        {
-          "id": "global-6",
-          "neutralHeadline": "Netanyahu Backed Off From Striking Iran This Week After Failing To Get U.S. Support",
-          "neutralSummary": "Israel sought permission from the U.S. to strike Iran this week, but the Trump administration discouraged it from doing so.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "HuffPost",
-              "initials": "HP",
-              "domain": "huffpost.com",
-              "headline": "Netanyahu Backed Off From Striking Iran This Week After Failing To Get U.S. Support",
-              "url": "https://www.huffpost.com/entry/netanyahu-backed-off-iran-strike-failed-us-support_n_6b0dd314e4b06187a5439315"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Fox News",
-              "initials": "FN",
-              "domain": "foxnews.com",
-              "headline": "Netanyahu a 'step away' from striking Iran before failing to get US support, report says",
-              "url": "https://www.foxnews.com/world/netanyahu-step-away-striking-iran-failing-get-us-support-report-says"
-            }
-          ]
-        },
-        {
-          "id": "global-7",
-          "neutralHeadline": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
-          "neutralSummary": "The case will be a high-profile test of whether the court can successfully prosecute political leaders for alleged crimes they commit in office.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "optimistic",
-              "source": "HuffPost",
-              "initials": "HP",
-              "domain": "huffpost.com",
-              "headline": "Ex-Philippines President Duterte Pleads Not Guilty To Crimes Against Humanity At ICC",
-              "url": "https://www.huffpost.com/entry/duterte-pleads-not-guilty-icc-trial_n_6b0d5191e4b0944088255e8b"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-              "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
-            }
-          ]
-        },
-        {
-          "id": "global-8",
-          "neutralHeadline": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
-          "neutralSummary": "“That’s a good thing,” Donald Trump said about Sanchez’s loss. “He did a terrible job. He deserves to lose.”",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "HuffPost",
-              "initials": "HP",
-              "domain": "huffpost.com",
-              "headline": "Conservative And Far-Right Parties Win Spain's National Election, Defeating Sánchez",
-              "url": "https://www.huffpost.com/entry/spain-election-far-right-victory_n_6b0ca932e4b09440882521b0"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-              "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+              "headline": "Over 100 feared dead on migrant boat off Mauritania",
+              "url": "https://www.france24.com/en/over-100-feared-dead-on-migrant-boat-off-mauritania"
             }
           ]
         },
         {
           "id": "global-9",
-          "neutralHeadline": "Pentagon accuses China of testing a space-based weapon",
-          "neutralSummary": "The Pentagon on Tuesday said that China had tested a space-based weapon system and argued that space was now broadly recognised as \"a warfighting domain\". The US military in September admitted to having deployed its own weapons in Earth's orbit.",
+          "neutralHeadline": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+          "neutralSummary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
           "versions": [
             {
               "political": "left",
@@ -260,17 +233,8 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "China tested a new space-based weapon, Pentagon says",
-              "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "France 24",
-              "initials": "F24",
-              "domain": "france24.com",
-              "headline": "Pentagon accuses China of testing a space-based weapon",
-              "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon"
+              "headline": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+              "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss"
             }
           ]
         }
@@ -281,85 +245,60 @@
       "stories": [
         {
           "id": "us-1",
-          "neutralHeadline": "Warren Buffett, homespun investor who built a vast fortune, dies at 96",
-          "neutralSummary": "Revered as the “Oracle of Omaha,” he pledged to donate almost all of his money to charity.",
+          "neutralHeadline": "Federal appeals court rules firing squad execution of Nidal Hasan is back on",
+          "neutralSummary": "Federal appeals court rules firing squad execution of Nidal Hasan is back on&nbsp;&nbsp;NBC NewsNidal Hasan’s execution can proceed, judges rule as government wins appeal&nbsp;&nbsp;CNNUS appeals court allows execution of Fort Hood shooter to proceed&nbsp;&nbsp;Yahoo News SingaporeAppellate Court Ov",
           "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "New York Times",
+              "initials": "NYT",
+              "domain": "nytimes.com",
+              "headline": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
+            },
             {
               "political": "left",
               "tone": "neutral",
               "source": "Washington Post",
               "initials": "WP",
               "domain": "washingtonpost.com",
-              "headline": "Warren Buffett, homespun investor who built a vast fortune, dies at 96",
-              "url": "https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/"
+              "headline": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
+              "url": "https://www.washingtonpost.com/politics/2026/12/02/appeals-court-clears-way-fort-hood-shooters-execution-by-firing-squad/"
             },
             {
-              "political": "left",
+              "political": "center",
               "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Legendary investor Warren Buffett dies",
-              "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
+              "source": "NBC News",
+              "initials": "NN",
               "domain": "news.google.com",
-              "headline": "US billionaire investor Warren Buffett dies aged 96",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DeFFKaFROckVUd2tuYmZnd1lzb3N4VWtWZnRuSEpCWXJfb05OQ2NiUGdWUy1wcm9wcl9sWEdMQm10dHhXNVd0SHA2QVh4Tlg4bEhoa2hn?oc=5"
+              "headline": "Federal appeals court rules firing squad execution of Nidal Hasan is back on",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlhWcEJDZFVfQ2RaTm1Kc2ZNdkR6ekZaMjR2akJEdnpCakRfdEpVc2hEU2NKNFpyR1g4b3lTLTE0Q1Jwck9lTnM0NS01WTY3VDZ6MmJER0ZrakxCU1NfRUY5bmp2eDF6MGZWVVJCMTFjUGtBRk5UMkdFM29zR1BPTGdwU1Z2eC1NT200TlhSa2I3WU1KOE1INkRBNjBrZnVmRlhQdHZHMXNFdTBSTlhySF9NZEJqdkc0Mmc0OXZkRDFRUm1ZRVo5eg?oc=5"
             },
             {
               "political": "right",
               "tone": "neutral",
-              "source": "Daily Wire",
-              "initials": "DW",
-              "domain": "dailywire.com",
-              "headline": "Legendary Investor Warren Buffett Dead At 96",
-              "url": "https://www.dailywire.com/news/legendary-investor-warren-buffett-dead-at-96"
+              "source": "NY Post",
+              "initials": "NYP",
+              "domain": "nypost.com",
+              "headline": "Fort Hood terrorist Nidal Hasan’s execution can carry on as planned, appeals court rules",
+              "url": "https://nypost.com/2026/12/02/us-news/fort-hood-terrorist-nidal-hasans-execution-can-carry-on-as-planned-appeals-court/"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Washington Examiner",
+              "initials": "WE",
+              "domain": "washingtonexaminer.com",
+              "headline": "Nidal Hasan’s execution can proceed, appeals court rules",
+              "url": "https://www.washingtonexaminer.com/news/justice/4821099/appeals-court-nidal-hasan-execution-proceed/"
             }
           ]
         },
         {
           "id": "us-2",
-          "neutralHeadline": "House passes landmark permitting reform bill, sending it to Trump’s desk",
-          "neutralSummary": "House passes landmark permitting reform bill, sending it to Trump’s desk&nbsp;&nbsp;The HillTrump scores major bipartisan win as Congress passes sweeping energy and jobs bill&nbsp;&nbsp;Fox NewsAffordability Meets the Resistance&nbsp;&nbsp;New York MagazineHouse Passes BAAJA Permitting Bill, Sending",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "HuffPost",
-              "initials": "HP",
-              "domain": "huffpost.com",
-              "headline": "House Passes Bill To Compel The Release Of More Epstein Records",
-              "url": "https://www.huffpost.com/entry/congress-epstein-bill_n_6b0f539ce4b075a289b76250"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "New York Times",
-              "initials": "NYT",
-              "domain": "nytimes.com",
-              "headline": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
-              "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "The Hill",
-              "initials": "TH",
-              "domain": "news.google.com",
-              "headline": "House passes landmark permitting reform bill, sending it to Trump’s desk",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUldMSndkT3ZFMklsUk5rdzd2R1FiNnhKOU9XQzNsX1VBMEZVN2VCc3JkVXJYT2otLUk0Mmg0bHRyZV9mLU03NFRQNEVLa0R3bFA2dDhnWWtoaVkyVVpScEkzX0tONXgyRHV0OUpfV2RkeHBJT3FMVkI5QmxmREVYYlVfXzlhT3FFN1RjZFpxMzQ0ZkZmQ2YxUnpoMTPSAaIBQVVfeXFMT2ZyN3k2YktjOUR1UkxVWnowMnpYS0sxSmQxcnFFZzVNQl9sd0g3RVhwUVNrUjVoZFJ1dG5SYW1XaFJNTU1JODhNNE1tdmVVQlBkbVRYRDF6dDlWTzlrdl82MWs3ZXI1UG43V0FLM05DNDF4bWRZOU84NHpqVW9lQU5wVTZhRmthc29xc3BYTzlabmNPbzU1MURvdm1xdmZoZ3dB?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "us-3",
-          "neutralHeadline": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
-          "neutralSummary": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown&nbsp;&nbsp;AP NewsSupreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles&nbsp;&nbsp;The New York TimesUS supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision&nbsp;&nbsp;Th",
+          "neutralHeadline": "Here’s what’s in the new Epstein Transparency bill passed by Congress",
+          "neutralSummary": "The second Epstein Files Transparency Act passed the Senate on Wednesday in a fast-tracked vote and is now headed to President Trump’s desk. But what makes the bill different from its predecessor? The 2026 bill would entitle state attorneys general, members of Congress and survivors of late convicte",
           "versions": [
             {
               "political": "left",
@@ -367,8 +306,8 @@
               "source": "New York Times",
               "initials": "NYT",
               "domain": "nytimes.com",
-              "headline": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
-              "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
+              "headline": "Epstein Files Bill Heads to Trump After Clearing Congress",
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
             },
             {
               "political": "left",
@@ -376,67 +315,8 @@
               "source": "NPR",
               "initials": "NPR",
               "domain": "npr.org",
-              "headline": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans",
-              "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "AP",
-              "initials": "AP",
-              "domain": "news.google.com",
-              "headline": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjdTTkJCN2txanVXb0hjWEFmZ1ZmSGRFQWlVdVg2RmZLV3U4TEJjbENGZmsyajQydFRoZVVfS3c0MVpUSnhpQ1NNRVItdGFwV3lmUFJNeEVMRWtIdFpXb0xYa0FLUUVTSHNJT3ZpdkUxVDhCVUtaa2pMeU81RVNVTHRKMzEwZ0p2bWNsT1lOeVVoeHlFcnBBUUVsM1FueDBlQUVXaWhocWJjc3gxU29tU0ZJMm50dw?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "us-4",
-          "neutralHeadline": "John Wayne Airport is renamed over racist comments from 1971",
-          "neutralSummary": "The Orange County Board of Supervisors approved the change Tuesday.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Washington Post",
-              "initials": "WP",
-              "domain": "washingtonpost.com",
-              "headline": "John Wayne Airport is renamed over racist comments from 1971",
-              "url": "https://www.washingtonpost.com/nation/2026/12/01/john-wayne-airport-could-be-renamed-over-racist-comments/"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "news.google.com",
-              "headline": "California officials vote to strip John Wayne's name from airport",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10VGU3Q1h5V1BGendicmZxRkFPN00tZVNxdXdyVzZyMmRtRnBrbnNEN0dXN3MtQWxEbUhmSzhlTFRGY0F6WTNucVlHUnF4M2ZoTGZVVl94ZzgxUHM?oc=5"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Daily Wire",
-              "initials": "DW",
-              "domain": "dailywire.com",
-              "headline": "Dems Strip John Wayne’s Name From Airport Over 1971 Playboy Interview",
-              "url": "https://www.dailywire.com/news/dems-strip-john-waynes-name-from-airport-over-1971-playboy-interview"
-            }
-          ]
-        },
-        {
-          "id": "us-5",
-          "neutralHeadline": "Ayanna Pressley hospitalized with ‘debilitating head pain",
-          "neutralSummary": "Rep. Ayanna Pressley (D-Mass.) suffered a medical emergency while at the Capitol Building for votes late Tuesday evening that required her to be transported to a local hospital, the congresswoman&#8217;s office confirmed in a statement. According to the statement, &#8220;Congresswoman Pressley exper",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Washington Post",
-              "initials": "WP",
-              "domain": "news.google.com",
-              "headline": "Rep. Ayanna Pressley taken to hospital for ‘debilitating head pain’",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWc5bkVxZmh2aE1xMkU1NzFwUTl3Q2R1ZHZ6anEzZmFIWDdyMjB3X01sY3pYTXQzWkw4TTYxUzJOdXUyOFppY1BnMU5zNXhmUXpfcnYtX2d1RHRLVFdteWxPUF9pbnhaY21NMFVORHhTUGJwRkRNbU1HZ3VEekp0M1lXWXI5bHhSN3k1RFNVRGdjbld4VHRIQlJPS3JWWE42dEJEdG9XT25OTG9VYnc?oc=5"
+              "headline": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
             },
             {
               "political": "center",
@@ -444,8 +324,8 @@
               "source": "The Hill",
               "initials": "TH",
               "domain": "thehill.com",
-              "headline": "Ayanna Pressley hospitalized with ‘debilitating head pain",
-              "url": "https://thehill.com/homenews/house/6253071-ayanna-pressley-medical-emergency/"
+              "headline": "Here’s what’s in the new Epstein Transparency bill passed by Congress",
+              "url": "https://thehill.com/homenews/senate/6255178-congress-epstein-transparency-act-2-explained/"
             },
             {
               "political": "right",
@@ -453,15 +333,15 @@
               "source": "Fox News",
               "initials": "FN",
               "domain": "foxnews.com",
-              "headline": "Rep Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
-              "url": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol"
+              "headline": "Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution",
+              "url": "https://www.foxnews.com/politics/congress-passes-epstein-files-bill-federal-officials-risk-criminal-prosecution"
             }
           ]
         },
         {
-          "id": "us-6",
-          "neutralHeadline": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
-          "neutralSummary": "Senate Democrats elected Senate Minority Leader Chuck Schumer (D-N.Y.) as the majority leader for the 120th Congress. He fended off a challenge from progressive Sen. Chris Van Hollen (D-Md.) amid calls for change within the caucus after the party’s sweeping midterm victories. Schumer received 38 vot",
+          "id": "us-3",
+          "neutralHeadline": "Nancy Mace on Epstein bill: ‘People need to go to f‑‑‑ing prison’",
+          "neutralSummary": "Rep. Nancy Mace (R-S.C.) said Wednesday that “people need to go to f‑‑‑ing prison” during a press conference for a new bill centered around files linked to convicted sex offender Jeffrey Epstein. &#8220;The way that the Epstein victims have been treated by the American government is shameful. It is",
           "versions": [
             {
               "political": "left",
@@ -469,33 +349,8 @@
               "source": "HuffPost",
               "initials": "HP",
               "domain": "huffpost.com",
-              "headline": "House Delivers Contentious Permitting Reform Bill To Trump’s Desk",
-              "url": "https://www.huffpost.com/entry/permitting-reform-baaja-house-passes_n_6b0ec668e4b0d91a180441dd"
-            },
-            {
-              "political": "center",
-              "tone": "optimistic",
-              "source": "The Hill",
-              "initials": "TH",
-              "domain": "thehill.com",
-              "headline": "Live updates: Schumer beats Van Hollen to lead Senate Dems; House passes permitting reform bill",
-              "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/"
-            }
-          ]
-        },
-        {
-          "id": "us-7",
-          "neutralHeadline": "Senate Democrats Pick Chuck Schumer For Majority Leader",
-          "neutralSummary": "Schumer defeated Sen. Chris Van Hollen (D-Md.) in a vote among their colleagues.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "HuffPost",
-              "initials": "HP",
-              "domain": "huffpost.com",
-              "headline": "Senate Democrats Pick Chuck Schumer For Majority Leader",
-              "url": "https://www.huffpost.com/entry/senate-democrats-pick-chuck-schumer-majority-leader_n_6b0df1e6e4b06187a5445d01"
+              "headline": "Nancy Mace Reacts To Potential Release Of More Epstein Files: ‘About F**king Time’",
+              "url": "https://www.huffpost.com/entry/nancy-mace-epstein-files-bill-about-fucking-time_n_6b0ffbe4e4b0df7d958319f2"
             },
             {
               "political": "left",
@@ -503,15 +358,58 @@
               "source": "Vox",
               "initials": "VOX",
               "domain": "vox.com",
-              "headline": "Chuck Schumer, professional fall guy",
-              "url": "https://www.vox.com/today-explained-newsletter/512630/chuck-schumer-senate-majority-leader"
+              "headline": "The new bill to release more Epstein files, briefly explained",
+              "url": "https://www.vox.com/the-logoff-newsletter-trump/513069/congress-massie-trump-epstein-files-transparency-act-ii"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "The Hill",
+              "initials": "TH",
+              "domain": "thehill.com",
+              "headline": "Nancy Mace on Epstein bill: ‘People need to go to f‑‑‑ing prison’",
+              "url": "https://thehill.com/homenews/house/6255121-mace-epstein-files-transparency-act/"
             }
           ]
         },
         {
-          "id": "us-8",
-          "neutralHeadline": "The World’s Largest Wildlife Crossing Is Opening Near Los Angeles",
-          "neutralSummary": "The project aims to provide safe passage over Highway 101 for mountain lions, coyotes, badgers, deer, lizards, butterflies and other creatures.",
+          "id": "us-4",
+          "neutralHeadline": "Supreme Court asks: Are AR-15s too popular to ban?",
+          "neutralSummary": "Supreme Court asks: Are AR-15s too popular to ban?&nbsp;&nbsp;AxiosUS Supreme Court weighs state bans on assault-style rifles&nbsp;&nbsp;BBCSupreme Court Seems Skeptical of Bans on AR-15-Style Guns&nbsp;&nbsp;The New York TimesSupreme Court appears divided over whether bans on AR-15-style semiautoma",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Vox",
+              "initials": "VOX",
+              "domain": "vox.com",
+              "headline": "Trump’s torture loophole is back before the Supreme Court",
+              "url": "https://www.vox.com/politics/512068/supreme-court-trump-torture-loophole-dhs-dvd"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "New York Times",
+              "initials": "NYT",
+              "domain": "nytimes.com",
+              "headline": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Axios",
+              "initials": "AX",
+              "domain": "news.google.com",
+              "headline": "Supreme Court asks: Are AR-15s too popular to ban?",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHdmVG1IYUY2SlI0V09fTnlMcXBwNVZMOXBhMi0zRVFTVm5aWFNqN3JlbjJjbWlOVTA0ZGxmTTE4Y01xeFQ1aS16NjNYaGhzaXFHMzdFel83Rm1STlJ0NTZiVW1rYnZpbWxyN0ZQa1dLWm9pUno4aEdxUmdYT0VsX0NhX1ozZkRJSmNqcg?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "us-5",
+          "neutralHeadline": "F.A.A. Oversight Failure Contributed to Ground Stop, Duffy Says",
+          "neutralSummary": "But the transportation secretary again blamed the contractor L3Harris for the incident, which led to widespread flight delays.",
           "versions": [
             {
               "political": "left",
@@ -519,8 +417,8 @@
               "source": "New York Times",
               "initials": "NYT",
               "domain": "nytimes.com",
-              "headline": "The World’s Largest Wildlife Crossing Is Opening Near Los Angeles",
-              "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html"
+              "headline": "F.A.A. Oversight Failure Contributed to Ground Stop, Duffy Says",
+              "url": "https://www.nytimes.com/2026/12/02/us/politics/faa-ground-stop-duffy-hearing.html"
             },
             {
               "political": "left",
@@ -528,15 +426,74 @@
               "source": "Washington Post",
               "initials": "WP",
               "domain": "washingtonpost.com",
-              "headline": "World’s largest wildlife crossing aims to ‘improve the dating lives’ of cougars",
-              "url": "https://www.washingtonpost.com/nation/2026/12/02/worlds-largest-wildlife-crossing-aims-improve-dating-lives-cougars/"
+              "headline": "Sean Duffy faces Senate skepticism as he deflects blame for ground stop",
+              "url": "https://www.washingtonpost.com/transportation/2026/12/02/duffy-faces-senate-skepticism-he-deflects-blame-ground-stop/"
             }
           ]
         },
         {
-          "id": "us-9",
-          "neutralHeadline": "What to Know About the Storm That Pummeled Southern California",
-          "neutralSummary": "The severe weather set off raging currents that swept through communities across the region. Damage assessments in the worst-hit areas could take days, officials said.",
+          "id": "us-6",
+          "neutralHeadline": "Supreme Court appears skeptical that bans on AR-15 rifles are constitutional",
+          "neutralSummary": "The justices heard arguments in two important gun cases, setting up a blockbuster ruling on firearms that have deeply divided Americans.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Washington Post",
+              "initials": "WP",
+              "domain": "washingtonpost.com",
+              "headline": "Supreme Court appears skeptical that bans on AR-15 rifles are constitutional",
+              "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapons bans",
+              "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Fox News",
+              "initials": "FN",
+              "domain": "foxnews.com",
+              "headline": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
+              "url": "https://www.foxnews.com/politics/supreme-court-seemingly-divided-striking-down-state-local-bans-ar-15s"
+            }
+          ]
+        },
+        {
+          "id": "us-7",
+          "neutralHeadline": "Rubio Warns Of Russia-Ukraine War Spillover With 'Unimaginable' Dangers",
+          "neutralSummary": "The war could “metastasize” and spread to other countries, he said in a meeting of NATO foreign ministers.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Rubio Warns Of Russia-Ukraine War Spillover With 'Unimaginable' Dangers",
+              "url": "https://www.huffpost.com/entry/rubio-warning-russia-ukraine-war-spillover_n_6b101469e4b0d2eeb434c21c"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "The Guardian",
+              "initials": "TG",
+              "domain": "news.google.com",
+              "headline": "Russia’s war against Ukraine could spread across the globe, US warns",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "us-8",
+          "neutralHeadline": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
+          "neutralSummary": "The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.",
           "versions": [
             {
               "political": "left",
@@ -544,17 +501,33 @@
               "source": "New York Times",
               "initials": "NYT",
               "domain": "nytimes.com",
-              "headline": "What to Know About the Storm That Pummeled Southern California",
-              "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html"
-            },
+              "headline": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
+              "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html"
+            }
+          ]
+        },
+        {
+          "id": "us-9",
+          "neutralHeadline": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+          "neutralSummary": "The shift, though small, could have profound implications for the country’s self-image, economy and global standing if sustained in the years ahead.",
+          "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "news.google.com",
-              "headline": "'Gnarly' storm causes flash flooding and rescues across southern California",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OSF9wY1IyTGxMejNDc2FHOXgxcU1QMnRDNVc4Nms3anVHTTNTSndoT1pHMGJOMU9kR1dpWjM0bkNuWnh2TEp5aXpua2FEX2U0M1Q4bndHZjlJS28?oc=5"
+              "source": "New York Times",
+              "initials": "NYT",
+              "domain": "nytimes.com",
+              "headline": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+              "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Daily Wire",
+              "initials": "DW",
+              "domain": "dailywire.com",
+              "headline": "U.S. Population Shrinks Due To Trump’s Immigration Crackdown, Study Finds",
+              "url": "https://www.dailywire.com/news/u-s-population-shrinks-due-to-trumps-immigration-crackdown-study-finds"
             }
           ]
         }
@@ -622,47 +595,22 @@
         },
         {
           "id": "singapore-4",
-          "neutralHeadline": "Police probing photo of youths displaying Singapore flag with hammer and sickle emblem added",
-          "neutralSummary": "The hammer-and-sickle motif is a globally recognised symbol of communism.",
+          "neutralHeadline": "Malaysia military officers suspected of smuggling tonnes of drugs",
+          "neutralSummary": "Those arrested included nine air force personnel, among them several officers ranked captain and lieutenant, as well as a prison official and a foreign national.",
           "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "Police probing photo of youths displaying Singapore flag with hammer and sickle emblem added",
-              "url": "https://www.straitstimes.com/singapore/police-probing-photo-of-youths-displaying-singapore-flag-with-hammer-and-sickle-emblem-added"
-            },
             {
               "political": "center",
               "tone": "neutral",
               "source": "CNA",
               "initials": "CNA",
-              "domain": "news.google.com",
-              "headline": "Police investigating after photos of youths with modified Singapore flag circulate online",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemFoNjN6cGtHVGJvX193Sk1ramFrUmF2SUVzMXZiMzV4d2RJekNEbVVTeUpYSDRVMDNaQWhoZUFkSGJSakxOeXppWEpiX0s0SnR4VEI3V0lMeFlDZ3hJMmhTQW95cmlUQ2Ftbi1DWnBmaUdkTDNnT3dKLWRxQ2lMMTB6VlNQVEJUMGJtLXA2ZDR2YUk?oc=5"
+              "domain": "channelnewsasia.com",
+              "headline": "Malaysia military officers suspected of smuggling tonnes of drugs",
+              "url": "https://www.channelnewsasia.com/asia/malaysia-military-officers-suspected-smuggling-tonnes-drugs-6598921"
             }
           ]
         },
         {
           "id": "singapore-5",
-          "neutralHeadline": "Five taken to hospital, 80 evacuated after fire breaks out in Tampines flat",
-          "neutralSummary": "SCDF said the fire had spread to the bedroom, kitchen and living room.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "Five taken to hospital, 80 evacuated after fire breaks out in Tampines flat",
-              "url": "https://www.straitstimes.com/singapore/five-taken-to-hospital-80-evacuated-after-fire-breaks-out-in-tampines-flat"
-            }
-          ]
-        },
-        {
-          "id": "singapore-6",
           "neutralHeadline": "China extends visa-free policy until the end of 2028",
           "neutralSummary": "Under the scheme, ordinary passport holders from eligible nations can enter China for business, tourism, family visits, or transit for up to 30 days without a visa.",
           "versions": [
@@ -678,7 +626,7 @@
           ]
         },
         {
-          "id": "singapore-7",
+          "id": "singapore-6",
           "neutralHeadline": "Malaysia’s king orders Anthony Loke to continue as transport minister, says PM Anwar",
           "neutralSummary": "It is the latest twist in a saga that began when Loke first announced his resignation in September to protest former premier Najib Razak’s house arrest following a conditional royal pardon.",
           "versions": [
@@ -694,18 +642,18 @@
           ]
         },
         {
-          "id": "singapore-8",
-          "neutralHeadline": "North Korea's Kim tells Xi ties with China are 'first strategic task'",
-          "neutralSummary": "North Korea's Kim tells Xi ties with China are 'first strategic task'&nbsp;&nbsp;CNANorth Korea and China pledged closer ties in Kim's first state visit&nbsp;&nbsp;BBCNorth Korea vows to make China ties top foreign policy priority in historic meeting&nbsp;&nbsp;CNBCTakeaways from North Korean leader",
+          "id": "singapore-7",
+          "neutralHeadline": "‘I thought I could definitely kill someone’: Suspect who pushed woman onto tracks in Tokyo",
+          "neutralSummary": "‘I thought I could definitely kill someone’: Suspect who pushed woman onto tracks in Tokyo&nbsp;&nbsp;The Straits TimesChinese man to be charged with murder after pushing woman onto Tokyo train tracks&nbsp;&nbsp;BBCSuspect in fatal push incident chose station with no platform screen doors&nbsp;&nbsp",
           "versions": [
             {
               "political": "center",
               "tone": "neutral",
-              "source": "CNA",
-              "initials": "CNA",
+              "source": "Straits Times",
+              "initials": "ST",
               "domain": "news.google.com",
-              "headline": "North Korea's Kim tells Xi ties with China are 'first strategic task'",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkRpRzNjbWhkaWFjV1I3Si1nbUVvZzlQTnB2T0FHQjRiUkdraDN5QXNaLVdERmVzeVM2Wk5MUUdHWmhodzFVT3BLQkFORi1RYlpWLTVldldnY2F1OVVxMlpIOXBzZTA5QU5FUU5yTEdjZzhtZ1F2djllN3h2eVdvMHNOR0NvUjNZQ3pGMUFhbURmRGd3enllTDR1NjRNeTZxUGhQLQ?oc=5"
+              "headline": "‘I thought I could definitely kill someone’: Suspect who pushed woman onto tracks in Tokyo",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVNpR2hqdWdXaklEWEMyVVBUSWMzODlmQ2owaE1NcXE3eFJSWXR5SUU0d0hZSlZiTkhJZlVnZl9YZVR0eDZ1RUFObWhZbXJHNlpzSWZKQWRNUkMxSE1ZWHZPWVZObEhsaktfaTY1MGFNSDFuV0NiLWtRc01zN1V4ellCVUhaYlZLVWpBcndjUHZoUmdfZmk3bkhGWkxLTGdlRHBhUjBEVHRjZ2dCNTlYTG05d1hWY1dxZk9tVVFabGpaR1RVcm8zbWVDRQ?oc=5"
             },
             {
               "political": "left",
@@ -713,15 +661,15 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "North Korea and China pledged closer ties in Kim's first state visit",
-              "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+              "headline": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+              "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss"
             }
           ]
         },
         {
-          "id": "singapore-9",
-          "neutralHeadline": "Missing: 18-year-old girl last seen in Toa Payoh on Dec 2",
-          "neutralSummary": "Putri Norhannie Syah Mohd Yazid was wearing a green T-shirt and light blue jeans.",
+          "id": "singapore-8",
+          "neutralHeadline": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
+          "neutralSummary": "The 2026 haze has lessons for us about sustainable cities - from minimising disruption to working with neighbours",
           "versions": [
             {
               "political": "center",
@@ -729,8 +677,24 @@
               "source": "Straits Times",
               "initials": "ST",
               "domain": "straitstimes.com",
-              "headline": "Missing: 18-year-old girl last seen in Toa Payoh on Dec 2",
-              "url": "https://www.straitstimes.com/singapore/missing-18-year-old-girl-last-seen-in-toa-payoh-on-dec-2"
+              "headline": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
+              "url": "https://www.straitstimes.com/singapore/what-the-2026-haze-teaches-us-about-sustainable-cities-and-how-youths-can-respond"
+            }
+          ]
+        },
+        {
+          "id": "singapore-9",
+          "neutralHeadline": "Singapore and Malaysian armies complete combined battalion exercise in Johor",
+          "neutralSummary": "About 225 soldiers took part in the 30th edition of Exercise Semangat Bersatu from Nov 25 to Dec 2.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Straits Times",
+              "initials": "ST",
+              "domain": "straitstimes.com",
+              "headline": "Singapore and Malaysian armies complete combined battalion exercise in Johor",
+              "url": "https://www.straitstimes.com/singapore/singapore-and-malaysian-armies-complete-combined-battalion-exercise-in-johor"
             }
           ]
         }
@@ -741,51 +705,8 @@
       "stories": [
         {
           "id": "india-1",
-          "neutralHeadline": "Misha Bharti among MPs who cross-voted on delimitation bill in Lok Sabha",
-          "neutralSummary": "The cross-voting came as the BJP-led government secured the Lok Sabha's approval for the delimitation bill with 363 votes in favour.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Hindustan Times",
-              "initials": "HT",
-              "domain": "hindustantimes.com",
-              "headline": "Misha Bharti among MPs who cross-voted on delimitation bill in Lok Sabha",
-              "url": "https://www.hindustantimes.com/india-news/misa-bharti-among-mps-who-cross-voted-on-delimitation-bill-full-list-misha-bharti-101796209733482.html"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Economic Times",
-              "initials": "ET",
-              "domain": "economictimes.indiatimes.com",
-              "headline": "Delimitation Bill starts march to win Rajya Sabha's nod",
-              "url": "https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-bill-2026-rajya-sabha-lok-sabha-seat-expansion-womens-reservation-33-percent-quota-india-constituency-redraw-electoral-map/articleshow/136366548.cms"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "news.google.com",
-              "headline": "RJD MPs tear copy of Delimitation Bill in Lok Sabha during debate",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHEwMjZlU292XzhpQmxrVGlTT2pscDBSYndET25zRi1XMzdVRmFVNUV2NVFXX0JWS1BtVHZpbVhlOUs2Si1DWE5xT1RoYW5mYU1XVTkzNEdrdnVERHRab2lMTkJSRHZrdHlOZG85eWQtSFFUd01hRklOOGtDQ2c2Y2hMeDZiM3pfTHBybzRsV1ZXbGRZRzduVEtIN0w4YzdJS2ZjNmlDOFVCSHN5QU9rYjhwTG55bWvSAb4BQVVfeXFMT2phaXVoUFZPcUxjOFYyRkFXVk5WMk96cmlFVmJKN01lNk1zc2c2SThsZWxodmR5RzNkUWUxQTZINU11TktyQ2ZuckJ0dGV1R09ZSENhNUo5dEpyRjJ4NzUzNzdad1RKTHQzSFBScHhwLTRlVWp2dmpTa2RPUl8zY3ZmWXdLWERpOEl4XzJ4T09ZUlNUR0VQUTVNLWxELWZwZXJWcWFiMHJBTjd4ZHpadjZDTzZIQ3BrQjRQMnZMZw?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "optimistic",
-              "source": "AP",
-              "initials": "AP",
-              "domain": "news.google.com",
-              "headline": "Lok Sabha passes delimitation bill with 363 votes in favour, 166 against; one MP abstains",
-              "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd3hKbnNhQVhEbHlxai1kMEI1UlZheWNpcmN1ZXo5R0VyN21qcnhiZ1NoV1J4MEZpS19xUmNyWDR3WEY2M2xGSGdySzZQN0xWOWJhUXdEc3VnM09WMU9wcUNwTFBTSEl1Wm8wcjlyRHNFUnppSFB5eXJKSEVLSmJmaVV2a1JjZmF4ZzRmRnZZTlI1d2tmdTg5MUdOSTY4bUNCdEtZd2RGM21yeGk1NlRqOTVZLWc0Q01nYW9LQV9hVHBZQzRtRjd5TGRwZmJLaXRVakVhWFlYazROMDlfdW1saUR5TmlkRkdvaTRmQkgwZVY2dHFTVmxlUmpiMnY?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "india-2",
-          "neutralHeadline": "Indian Youth Congress defaces DMK MP Kanimozhi’s Delhi residence, writes ‘traitor’ amid delimitation row",
-          "neutralSummary": "In a post on X, the Indian Youth Congress said its workers would expose those termed traitors and snakes of democracy wherever they go or live.",
+          "neutralHeadline": "After Lok Sabha win, NDA seeks crucial majority in Rajya Sabha for delimitation bills",
+          "neutralSummary": "There are currently 244 members in the Rajya Sabha, with one vacancy. For two-thirds majority, the magic mark for the NDA-led government is 163.",
           "versions": [
             {
               "political": "left",
@@ -793,17 +714,17 @@
               "source": "The Hindu",
               "initials": "TH",
               "domain": "thehindu.com",
-              "headline": "DMK chief Stalin condemns vandalism at Kanimozhi’s Delhi residence, warns Congress of repercussions",
-              "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-chief-stalin-condemns-vandalism-at-kanimozhis-delhi-residence-warns-congress-of-repercussions/article71768966.ece"
+              "headline": "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabha for alleged cross-voting",
+              "url": "https://www.thehindu.com/news/national/aap-seeks-party-mp-malvinder-singh-kangs-removal-from-lok-sabha-for-alleged-cross-voting-on-delimitation-bills/article71767804.ece"
             },
             {
               "political": "left",
               "tone": "neutral",
-              "source": "NDTV",
-              "initials": "NDTV",
-              "domain": "ndtv.com",
-              "headline": "DMK MP Kanimozhi's Delhi Residence Defaced, \"Traitor\" Written On Gate",
-              "url": "https://www.ndtv.com/india-news/delimitation-bill-dmk-mp-kanimozhis-delhi-residence-defaced-traitor-written-on-gate-12406867#publisher=newsstand"
+              "source": "Indian Express",
+              "initials": "IE",
+              "domain": "indianexpress.com",
+              "headline": "Day after cross-voting, Amritpal’s party expels MP; AAP to remove Malvinder Singh Kang",
+              "url": "https://indianexpress.com/article/cities/chandigarh/day-after-cross-voting-amritpals-party-expels-mp-aap-to-remove-malvinder-singh-kang-10989162/"
             },
             {
               "political": "center",
@@ -811,65 +732,90 @@
               "source": "Hindustan Times",
               "initials": "HT",
               "domain": "hindustantimes.com",
-              "headline": "Indian Youth Congress defaces DMK MP Kanimozhi’s Delhi residence, writes ‘traitor’ amid delimitation row",
-              "url": "https://www.hindustantimes.com/india-news/indian-youth-congress-defaces-dmk-mp-kanimozhi-delhi-residence-writes-traitor-amid-delimitation-row-101796207228632.html"
+              "headline": "After Lok Sabha win, NDA seeks crucial majority in Rajya Sabha for delimitation bills",
+              "url": "https://www.hindustantimes.com/india-news/after-lok-sabha-win-nda-seeks-crucial-majority-in-rajya-sabha-for-delimitation-bills-101796231435489.html"
+            }
+          ]
+        },
+        {
+          "id": "india-2",
+          "neutralHeadline": "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
+          "neutralSummary": "State BJP leaders welcome the Bill, thanking Prime Minister Narendra Modi and questioning the Opposition",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "The Hindu",
+              "initials": "TH",
+              "domain": "thehindu.com",
+              "headline": "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
+              "url": "https://www.thehindu.com/news/national/west-bengal/delimitation-bills-women-bjp-leaders-celebrate-in-kolkata/article71769483.ece"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Scroll",
+              "initials": "SCR",
+              "domain": "news.google.com",
+              "headline": "NCP(SP) hit by more resignations over support for delimitation bills",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWXNCZF8wTXI2NUFOZkRmX2tEb21qZUFRb1ZsbjdRLWg1S19pN19uMzB4Q2Z0SGVTc0owcVFHLWVnbGlSc2NXVURpbXVmXy16dlJZUkszeGRVT2x3YklXUjRqTzh3NmdaaW9DUHlydWJxTnRDaUpkYTlVaUFaaTlydkxwdjlrMkFDOGhOTGNtbUxKMnNoRVo4dE85eGl5WWQ3WDU1ZXFNYjN2dHRLUC0yY3p4c2JLUGQyZU92adIBwgFBVV95cUxPSjRxN2NNQjJ4d1VqNVFERnRUbnA2bEpvcGJGenlzY09YUmtuUk1tVUdZTEZuclBPR0lRUXNXQ3dDU01sWU9KZzg5YUgyZHFtc2RIenpjUXZlSkFJZ3dnR0lYb0ZvWGxsbFBjMU5JQU53RkRwc3A0ZkJjRFF3R2tXRUpfckNMY3RrQ3U2Y2FrNHlUUWE4bEdHRU9IYVJQUXlqTl9ES1JEOXE2dmJjczRIQi1pdUJvQnYyMWE1Tm9YMWVqUQ?oc=5"
             }
           ]
         },
         {
           "id": "india-3",
-          "neutralHeadline": "'Have courage, speak on Sharia': Amit Shah hits back at Kharge's 'Manusmriti' jibe",
-          "neutralSummary": "Congress president Mallikarjun Kharge challenged the BJP on women's empowerment during a Rajya Sabha debate. He referenced the Manusmriti and the RSS while discussing women's rights. Union home minister Amit Shah defended the Manusmriti and criticised Kharge for not addressing other religious texts.",
+          "neutralHeadline": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+          "neutralSummary": "The Opposition’s attack against the Bills was spearheaded by members of the Congress, the Samajwadi Party and Left parties",
           "versions": [
             {
-              "political": "center",
+              "political": "left",
               "tone": "neutral",
-              "source": "Times of India",
-              "initials": "TOI",
-              "domain": "timesofindia.indiatimes.com",
-              "headline": "'Have courage, speak on Sharia': Amit Shah hits back at Kharge's 'Manusmriti' jibe",
-              "url": "https://timesofindia.indiatimes.com/india/have-courage-speak-on-sharia-amit-shah-hits-back-at-kharges-manusmriti-jibe/articleshow/136369594.cms"
+              "source": "The Hindu",
+              "initials": "TH",
+              "domain": "thehindu.com",
+              "headline": "Special Parliament session on delimitation: Heated debate in Rajya Sabha as it takes up delimitation Bills",
+              "url": "https://www.thehindu.com/news/national/delimitation-bills-special-session-parliament-rajya-sabha-proceedings-december-2-2026/article71768079.ece"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Delimitation Bill Highlights: Rajya Sabha Adjourned Till 11 am",
+              "url": "https://www.ndtv.com/india-news/delimitation-bill-live-updates-rajya-sabha-debate-voting-parliament-session-news-womens-reservation-bill-rahul-gandhi-pm-modi-12405002#publisher=newsstand"
+            }
+          ]
+        },
+        {
+          "id": "india-4",
+          "neutralHeadline": "A new government without Netanyahu? What an Eisenkot-led Israel could look like | HT Explainers",
+          "neutralSummary": "A new government without Netanyahu? What an Eisenkot-led Israel could look like | HT Explainers&nbsp;&nbsp;Hindustan TimesBennett rules out minority gov’t reliant on Joint List, stresses need for UTJ-opposed enlistment&nbsp;&nbsp;The Times of IsraelWhat’s behind Netanyahu’s call for protests against",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "\"Patience\": Gadi Eisenkot Vows To Form Israel Government Despite Ally Threat",
+              "url": "https://www.ndtv.com/world-news/gadi-eisenkot-vows-to-form-israel-government-despite-ally-threat-12409615#publisher=newsstand"
             },
             {
               "political": "center",
               "tone": "neutral",
               "source": "Hindustan Times",
               "initials": "HT",
-              "domain": "hindustantimes.com",
-              "headline": "Kharge invokes Manusmriti, RSS on women upliftment; Shah asks why not talk about Sharia",
-              "url": "https://www.hindustantimes.com/india-news/mallikarjun-kharge-congress-amit-shah-bjp-manusmriti-sharia-quran-rajya-sabha-delimitation-101796207462414.html"
-            }
-          ]
-        },
-        {
-          "id": "india-4",
-          "neutralHeadline": "Sule puts Maha shield to defend Delimitation Bill vote",
-          "neutralSummary": "Sule puts Maha shield to defend Delimitation Bill vote",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NDTV",
-              "initials": "NDTV",
-              "domain": "ndtv.com",
-              "headline": "Day After Vote For Delimitation, Supriya Sule's \"With INDIA Bloc\" Remark",
-              "url": "https://www.ndtv.com/india-news/day-after-vote-for-delimitation-supriya-sules-we-are-with-india-bloc-remark-12406494#publisher=newsstand"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Economic Times",
-              "initials": "ET",
-              "domain": "economictimes.indiatimes.com",
-              "headline": "Sule puts Maha shield to defend Delimitation Bill vote",
-              "url": "https://economictimes.indiatimes.com/news/politics-and-nation/supriya-sule-defends-delimitation-backing-says-maharashtra-could-have-lost-seats-under-population-formula/articleshow/136363824.cms"
+              "domain": "news.google.com",
+              "headline": "A new government without Netanyahu? What an Eisenkot-led Israel could look like | HT Explainers",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLTk4MzBGSHh0WjB2U3ZuSEEzbXZOTTdNMlZTTGRRZ0tHYUR0US1reEtXRWc1QXpscjd3eFZINUpQS1hpZVNSZDM5Z0hCMlFzaUNXZ0xtOGlqa1RWMGlUMERjeVEtdElVSkwwVTRlMG1ubjhGSUUwUFNKeC1JZ3JqSjRrYUFTMU4zdU9hQ1R2ZWpnSE4ybTFnUktmb0JCUEFoMXZmOHNhemNDRHEwWFNQcWgxZE0teTQ5azQwY1VybTVlT1Z3aW9zdnpLV3JfVGhnckRJcC0tY3oyczdo0gHiAUFVX3lxTE1nNGYtRDZDaVgzVF9fbTJBaG1mbzVjeUt0cnl3VEczMGdyeFF1bFVOS1Q1eE11dG05MFlibnY3R25nNDFHMWE5bzVSZVllOWw0NkdOd0dyQzJQZ3N4LUpYYmc1eXRuN0NlMVdVUnl6bHhJTTdDalVjcnZBYmZMcEh2dVR4VmxUN01GME9aUS16SlJyWHByLTY3UDNEaEk5UFkxblh2NXlUVmY3Z21FRks4NDFUb0tKWk9tS29NdGYxcy1LNUlVNTByOHJQUU56TmZ6eUxZcFBFblcwWG1jSFVxaGc?oc=5"
             }
           ]
         },
         {
           "id": "india-5",
-          "neutralHeadline": "Warren Buffett's 4 money rules: Debt &amp; retirement",
-          "neutralSummary": "Warren Buffett's 4 money rules: Debt &amp; retirement",
+          "neutralHeadline": "More Than 100 Feared Dead On Migrant Boat Off Mauritania",
+          "neutralSummary": "More than 100 people are feared dead on a migrant boat off the coast of Mauritania.",
           "versions": [
             {
               "political": "left",
@@ -877,24 +823,40 @@
               "source": "NDTV",
               "initials": "NDTV",
               "domain": "ndtv.com",
-              "headline": "Why Warren Buffett Avoided Quick Money. His 15 Rules Investors Must Know",
-              "url": "https://www.ndtv.com/business-news/why-warren-buffett-avoided-quick-money-his-15-investment-rules-investors-must-know-12406412#publisher=newsstand"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Economic Times",
-              "initials": "ET",
-              "domain": "economictimes.indiatimes.com",
-              "headline": "Warren Buffett's 4 money rules: Debt &amp; retirement",
-              "url": "https://economictimes.indiatimes.com/wealth/plan/warren-buffetts-4-money-rules-for-building-wealth-how-to-manage-debt-and-plan-for-retirement/articleshow/136364763.cms"
+              "headline": "More Than 100 Feared Dead On Migrant Boat Off Mauritania",
+              "url": "https://www.ndtv.com/world-news/more-than-100-feared-dead-on-migrant-boat-off-mauritania-12409438#publisher=newsstand"
             }
           ]
         },
         {
           "id": "india-6",
-          "neutralHeadline": "SP seeks info on 2 MPs absent for delimitation Bill vote, mulls expulsion",
-          "neutralSummary": "The Samajwadi Party has decided to push for the expulsion of two MPs, Ram Bhuwal Nishad and Neeraj Maurya, due to their failure to vote in the recent Delimitation Bill session. The party seeks guidance from Lok Sabha Speaker Om Birla about their unexplained absence and has advised members to refrain",
+          "neutralHeadline": "AISA chief among 40 detained amid protest against delimitation, SIR in Delhi",
+          "neutralSummary": "AISA chief among 40 detained amid protest against delimitation, SIR in Delhi",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Indian Express",
+              "initials": "IE",
+              "domain": "indianexpress.com",
+              "headline": "AISA chief among 40 detained amid protest against delimitation, SIR in Delhi",
+              "url": "https://indianexpress.com/article/cities/delhi/aisa-chief-neha-detained-delhi-sir-delimitation-protest-10989060/"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "The Hindu",
+              "initials": "TH",
+              "domain": "news.google.com",
+              "headline": "Delimitation Bill protests in Delhi: Residences of DMK MPs defaced, AISA’s Neha among several detained",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdE5pTl9TVi14ZjAzbWFoYjRnT3NWQmdITFdaTUl2Z2J4SHdpekxpU2F3cVdUTjFjRlVQYnZ1bXUzQ2l0RDdRb0VkUFFzdnFsSFk0dHljY3N5dk1TRWtfS1lOOWpOWGNEemY5X2NIVlgwOGo2T0d3blJhc3Z6ZDROaGp0UDFOQUtSLUY3NVZyRFA4clpmUENUT0VTa2JsWVBCaUc2V05ZVUtEYVAtTi1zZkdpUGhuV1dKZ09MTW5kSWFielM0aGpzWjFYUW0tRVhvb1NhTms2S29GRzc5OFVuVUlfREh3MENrcWE5OWRSa9IB9gFBVV95cUxPWWNuUEVqbWhRa0p0UHVfYkMxUVNDSUhBNWFqdm1tQnJfeGtXdzA4ckhFMXBzNEF1QlAzVmRkeF90YUQ4YnlvVnBaWGtqVVFqMC1mTDUzOHktV0F2TG4tYVROSUJyblZGd2FCNExSeUlMenN3M0FEMnBaaUZrRnI1Y0xfQmQ2R0VoaEFTN2VqY3I0VWhBTzR2M0liVE1uQi1Uem4za0JkY2pjbmJmRVAzWEt3MzFuUlFmQ2tHTXVwVENqLTFiZUVIMVpRSV85ZmRwZ0c3V3NsYzRHTDhTWlowSlJwOF8tcUdzVENPNHY0YnhGSWZQYlE?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "india-7",
+          "neutralHeadline": "How Warren Buffett influenced top money managers",
+          "neutralSummary": "How Warren Buffett influenced top money managers",
           "versions": [
             {
               "political": "center",
@@ -902,8 +864,49 @@
               "source": "Times of India",
               "initials": "TOI",
               "domain": "timesofindia.indiatimes.com",
-              "headline": "SP seeks info on 2 MPs absent for delimitation Bill vote, mulls expulsion",
-              "url": "https://timesofindia.indiatimes.com/india/will-obtain-clear-info-sp-on-two-mps-absent-for-delimitation-bill-vote-mulls-expulsion/articleshow/136371867.cms"
+              "headline": "How Warren Buffett influenced top money managers",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/how-warren-buffett-influenced-top-money-managers/articleshow/136390563.cms"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Bloomberg",
+              "initials": "BB",
+              "domain": "bloomberg.com",
+              "headline": "Oaktree's Howard Marks Remembers Warren Buffett",
+              "url": "https://www.bloomberg.com/news/videos/2026-12-02/oaktree-s-howard-marks-remembers-warren-buffett-video"
+            }
+          ]
+        },
+        {
+          "id": "india-8",
+          "neutralHeadline": "AAP asks Lok Sabha Speaker to disqualify MP",
+          "neutralSummary": "AAP asks Lok Sabha Speaker to disqualify MP",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Times of India",
+              "initials": "TOI",
+              "domain": "timesofindia.indiatimes.com",
+              "headline": "AAP asks Lok Sabha Speaker to disqualify MP",
+              "url": "https://timesofindia.indiatimes.com/india/aap-asks-lok-sabha-speaker-to-disqualify-mp/articleshow/136389922.cms"
+            }
+          ]
+        },
+        {
+          "id": "india-9",
+          "neutralHeadline": "Party to probe MP Padole’s accident, says Congress Nagpur chief after delimitation vote",
+          "neutralSummary": "Padole was injured in a car accident on the way to Nagpur airport and could fly to Delhi only at 7.40pm, though voting had already begun.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Hindustan Times",
+              "initials": "HT",
+              "domain": "hindustantimes.com",
+              "headline": "Party to probe MP Padole’s accident, says Congress Nagpur chief after delimitation vote",
+              "url": "https://www.hindustantimes.com/india-news/congress-to-probe-prashant-padole-accident-after-his-failure-to-join-delimitation-vote-nagpur-chief-101796221447103.html"
             },
             {
               "political": "left",
@@ -913,81 +916,6 @@
               "domain": "news.google.com",
               "headline": "Vote for delimitation Bill is not to settle scores with Congress: Stalin",
               "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdWdGY3RjNmZ0WjFFczU3eE1PSjNjVUs0YktMc3gxSDVFSHB0a3NTTHZndnVPNHZlZVctc1N3QjBTVUFLMi1PNG12SmJKQk44Yzdqci1FZ3VzYnY4bG5KYTdEcUNnSkxjcTdCWlNaNF9sQVFrRkJHXzdVR0ZZaWZTU0lmWWtKMno2M3Y5ZmtBSTJJTmxwdEtwUDlYb3JrVU1USWV2WW1jM1lCVVgyY0hUQWc5YzAwaEZIc1oyT0ZZeTJwQ1VEZmVDOU1LalRVTDBxSG5WRjIzQ0jSAd8BQVVfeXFMUGs0eUVpUGszVkhJWDBPbkg2REp5MU1CQTVyYkhEX01JNVBpNEpQNE9JZnkzRDIyUXJpYXZQMzdCZi1JQTJ6RXJGUzMwb25MQjV3bmp5YUZqX19fbHZKbW5uSkZoOTk5OGwxazVZZ013bWFPNGI4dTk4T3JIYTVySUs1VzVuZXhmOGdXZlBNRGxZM3FDeVlOZGlFZFRBQ3hkV2hQY0dSbl9UeW1PaUJCT0pjS0N1S1FVQnlYYU5kMFN0UVNxRVRJOWNwYlh0RTF6UXh3WFVzeEhxRWY2Tkxqcw?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "india-7",
-          "neutralHeadline": "'UP suffered biggest loss': Akhilesh targets BJP over delimitation bill",
-          "neutralSummary": "Akhilesh Yadav of the Samajwadi Party criticized the BJP regarding the delimitation exercise in Uttar Pradesh. He stated that Uttar Pradesh faced significant losses from the proposed changes in representation. Yadav expressed support for women's reservation but asserted that delimitation was the pri",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Times of India",
-              "initials": "TOI",
-              "domain": "timesofindia.indiatimes.com",
-              "headline": "'UP suffered biggest loss': Akhilesh targets BJP over delimitation bill",
-              "url": "https://timesofindia.indiatimes.com/india/up-suffered-biggest-loss-akhilesh-targets-bjp-vows-sp-alliance-will-win-most-mlas-in-upcoming-polls/articleshow/136367781.cms"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Economic Times",
-              "initials": "ET",
-              "domain": "economictimes.indiatimes.com",
-              "headline": "MVA rift deepens over Delimitation Bill",
-              "url": "https://economictimes.indiatimes.com/news/politics-and-nation/no-more-mva-sharad-pawar-led-ncps-stand-on-delimitation-bill-is-exposing-cracks-in-maharashtras-opposition-alliance-congress-says-now-only-congress/articleshow/136368644.cms"
-            }
-          ]
-        },
-        {
-          "id": "india-8",
-          "neutralHeadline": "No permission to Neha Bora for march to Parliament over delimitation, SIR: Delhi police",
-          "neutralSummary": "Deputy commissioner of police (central) Rohit Rajbir Singh confirmed that no permission was sought or granted for the proposed protest",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Hindustan Times",
-              "initials": "HT",
-              "domain": "hindustantimes.com",
-              "headline": "No permission to Neha Bora for march to Parliament over delimitation, SIR: Delhi police",
-              "url": "https://www.hindustantimes.com/india-news/no-permission-to-neha-bora-for-march-to-parliament-over-delimitation-sir-delhi-police-101796205110523.html"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "news.google.com",
-              "headline": "Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation, SIR",
-              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSGd2UzB2Q0JqMDNCQU43S2ZXWEU2X1B4YThqM3doazREVEFXbHdrdFF3UlFNUDJGU1daWnNlSmk2SHFuWmNSY2xrVW5DN3F5dzR4N1NuRno1N3hBdmpybE9pUmRDcm1XNzZ3eE9WN3ljRkFQVGZpTHQ5UEV6RzY0Vzk0LU9DN1hSdVZCX29fT3FWSG5JZmliZEFrS0VQdENTWGI4dkpmUDVwRWtHaklRRzB2Tmd3UExlTDF0MzZPUUwycmVDeEJwbm5BUnRPRlFqeVBMRGpoYVpKaGgtaTZPUjdR?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "india-9",
-          "neutralHeadline": "Warren Buffett's Legacy in Asia and the AI Era",
-          "neutralSummary": "\"Insight with Haslinda Amin\" is a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Al Jazeera",
-              "initials": "AJ",
-              "domain": "news.google.com",
-              "headline": "Warren Buffett, US investor who built Berkshire Hathaway, dies at 96",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUs5blVEWHp2Q2VtYzlfb0RjcTBGek5OeFBwNU1VOXl3ZnJpdGYxRzVGRW9sM1U0c2xhR1BZLWNZbVpCcDRXbHZIWllfcU9WRG5NdHl3Rkh3Mm10T1Q3Sl9YMHZSOHBqdkhid214ak1XLXg4Y3VzcGdLNjV6eV9lTUtKOG41U1I5WkpZNUZmRmVQS2lMOW5YQTF6c0N2YVZaR2taUNIBqgFBVV95cUxNVkw1ZWREa2FDb1FMa0NIOVF4MDFjTDM0dFBVT19nczJZU0hKODN6STRnb19KT0x3TDRqbmhsZEJjUmVNdkQzVXJkNmRYd01oR004aGMtUDdIZmxtRDMzdHVheG4tX1dpcWIwRlpPVnhWUWtEdW9VTGlHTWNaSEI4Z2xLU3kwTjRpUk15cG1uVFdiZ1RjbXlOWVo4Wmt6bHZZSnY3ZmZoUDVrZw?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Bloomberg",
-              "initials": "BB",
-              "domain": "bloomberg.com",
-              "headline": "Warren Buffett's Legacy in Asia and the AI Era",
-              "url": "https://www.bloomberg.com/news/videos/2026-12-02/insight-with-haslinda-amin-12-1-2026-video"
             }
           ]
         }
