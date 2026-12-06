@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:12:39.278603+00:00",
+  "generatedAt": "2026-12-06T09:37:35.019357+00:00",
   "regions": {
     "global": {
       "name": "Global",
@@ -24,8 +24,8 @@
               "source": "Al Jazeera",
               "initials": "AJ",
               "domain": "aljazeera.com",
-              "headline": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
+              "headline": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
             },
             {
               "political": "center",
@@ -35,20 +35,45 @@
               "domain": "france24.com",
               "headline": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
               "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "NY Post",
-              "initials": "NYP",
-              "domain": "nypost.com",
-              "headline": "Firing squad that executed Fort Hood terrorist Nidal Hasan made up of 14 soldiers — including one woman",
-              "url": "https://nypost.com/2026/12/05/us-news/firing-squad-that-executed-fort-hood-terrorist-nidal-hasan-made-up-of-14-soldiers/"
             }
           ]
         },
         {
           "id": "global-2",
+          "neutralHeadline": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+          "neutralSummary": "China tunnel fire kills 26 in world's deadliest such blaze in years&nbsp;&nbsp;Euronews.comFire breaks out in Chinese traffic tunnel, killing 26&nbsp;&nbsp;NPRAt Least 26 People Dead After Semi-Trailer Burst into Flames in Highway Tunnel and Driver Flees the Scene&nbsp;&nbsp;People.comHighway tunnel",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "The Guardian",
+              "initials": "TG",
+              "domain": "theguardian.com",
+              "headline": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+              "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "Highway tunnel fire in China kills 26, state media reports",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Euronews.com",
+              "initials": "E",
+              "domain": "news.google.com",
+              "headline": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDhpSzVNU2RrMFhiZTNxZVYyVExBLW8wRnY0ZVZwTHJUWFY5ZnQ1bGlGdGRtcnRBVlZyYmRsVjJqY0lFZTd5YnlXNGNsTmV5cFN1aWphV3RCTndYS2JGcnFHTW9JZzJXSDBfSVRNRnpZQmtIZThDck03ZzMyY0ZRZmZfM1hONDRsUTV4TFNZdDhKTlp1aEtWdlZ1bFFQRlNMT2REbw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "global-3",
           "neutralHeadline": "F-16 Fighter Jet Goes Down Over The Strait Of Hormuz And A Drone Boat Helps Rescue The Pilot",
           "neutralSummary": "“But he’s in good shape. Great shape, actually,” President Donald Trump told reporters.",
           "versions": [
@@ -82,43 +107,9 @@
           ]
         },
         {
-          "id": "global-3",
-          "neutralHeadline": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
-          "neutralSummary": "Russia: At least 5 killed in nuclear research center blast. What really happened?&nbsp;&nbsp;DW.comFive killed in explosion at Russian nuclear centre, officials say&nbsp;&nbsp;BBCFive killed in fire at Russian nuclear research centre&nbsp;&nbsp;The Guardian5 people dead after gunpowder blast at Russ",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "HuffPost",
-              "initials": "HP",
-              "domain": "huffpost.com",
-              "headline": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
-              "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "DW.com",
-              "initials": "D",
-              "domain": "news.google.com",
-              "headline": "Russia: At least 5 killed in nuclear research center blast. What really happened?",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhWjdELWVSdjBxRFkxbHhodFVwVHZSbFFVQU82R3UwYlJELWNNYWwweC13WmVfYVd2M0x2LXFpVzlnMFlIdGtJRV9obHN2Z2thbkM0MEp0Wlpid29GaUYySjJBUGQza2xZUVpsdUVXUdIBngFBVV95cUxNQ0dMWUtlek9qZUl6cU0xSTQ2N2tBQ0MzeGRyWnEzcTdXSXlQcjFZSm5TWldxV3hEQmoxYVpqa2ljb1dVNTZEMDhWUTBiQ2IyWXNQRzUtbnpJR0RTSTEwSkpUWmNCYXByb0VuTENmSnBXMXIwMmtIMGlCcDdLdUp2NWdlbjZCTWFxdEZEbUw2czlIZGY2LW9tTGhSU2NOUQ?oc=5"
-            },
-            {
-              "political": "right",
-              "tone": "pessimistic",
-              "source": "Fox News",
-              "initials": "FN",
-              "domain": "foxnews.com",
-              "headline": "Five people killed during fire at Russia's main nuclear weapons research center",
-              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
-            }
-          ]
-        },
-        {
           "id": "global-4",
-          "neutralHeadline": "At least five killed in Pakistan mine attack, dozens still held hostage",
-          "neutralSummary": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists.  Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950",
+          "neutralHeadline": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+          "neutralSummary": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether ​friendly fire led to the downing of an F-16 fighter jet near the ​Strait ‌of Horm",
           "versions": [
             {
               "political": "left",
@@ -126,31 +117,65 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "Al Jazeera",
-              "initials": "AJ",
-              "domain": "aljazeera.com",
-              "headline": "Nine killed in Baloch separatist attack on Pakistan mine",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
+              "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
             },
             {
               "political": "center",
-              "tone": "pessimistic",
+              "tone": "neutral",
               "source": "France 24",
               "initials": "F24",
               "domain": "france24.com",
-              "headline": "At least five killed in Pakistan mine attack, dozens still held hostage",
-              "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+              "headline": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
+              "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Fox News",
+              "initials": "FN",
+              "domain": "foxnews.com",
+              "headline": "Exclusive video shows Hamas terrorists using Gaza aid warehouse as military base",
+              "url": "https://www.foxnews.com/world/exclusive-video-shows-hamas-terrorists-using-gaza-aid-warehouse-military-base"
             }
           ]
         },
         {
           "id": "global-5",
+          "neutralHeadline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "neutralSummary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Al Jazeera",
+              "initials": "AJ",
+              "domain": "aljazeera.com",
+              "headline": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "NY Post",
+              "initials": "NYP",
+              "domain": "nypost.com",
+              "headline": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
+              "url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
+            }
+          ]
+        },
+        {
+          "id": "global-6",
           "neutralHeadline": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
           "neutralSummary": "Steven Mylrea and his dog buzzed Havana in an ultralight seaplane on Friday, before returning to Florida airportA Canadian man and his dog buzzed Havana in an ultralight seaplane on Friday, scattering pamphlets calling for the overthrow of Cuba’s communist government, and dropping strips of beef jer",
           "versions": [
@@ -175,59 +200,9 @@
           ]
         },
         {
-          "id": "global-6",
-          "neutralHeadline": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-          "neutralSummary": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrestEdmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Guardian",
-              "initials": "TG",
-              "domain": "theguardian.com",
-              "headline": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-              "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-              "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
-            }
-          ]
-        },
-        {
           "id": "global-7",
-          "neutralHeadline": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-          "neutralSummary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reportsTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.“A heavy duty semi-trailer truck caught f",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Guardian",
-              "initials": "TG",
-              "domain": "theguardian.com",
-              "headline": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-              "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "bbc.co.uk",
-              "headline": "Highway tunnel fire in China kills 26, state media reports",
-              "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "id": "global-8",
-          "neutralHeadline": "Head Of Nobel Peace Prize Committee Snubbed For Second Term In Rare Move With Global Implications",
-          "neutralSummary": "It’s the first time in the peace prize’s history that the committee’s chair has not been nominated to a second term.",
+          "neutralHeadline": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
+          "neutralSummary": "The emergency occurred at an industrial site unrelated to the nuclear cycle and “there was no threat to people and the environment,” said officials.",
           "versions": [
             {
               "political": "left",
@@ -235,24 +210,24 @@
               "source": "HuffPost",
               "initials": "HP",
               "domain": "huffpost.com",
-              "headline": "Head Of Nobel Peace Prize Committee Snubbed For Second Term In Rare Move With Global Implications",
-              "url": "https://www.huffpost.com/entry/norway-nobel-peace-prize-committee_n_6b116aa6e4b027e2a8724c89"
+              "headline": "Blast At Russia’s Main Nuclear Arms Research Center Kills 5, But Officials Say No Radiation Leaked",
+              "url": "https://www.huffpost.com/entry/russia-nuclear-research-center-emegerncy_n_6b129de4e4b0113c43a98e2b"
             },
             {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Head of Nobel Peace Prize committee won't get second term in rare move",
-              "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+              "political": "right",
+              "tone": "pessimistic",
+              "source": "Fox News",
+              "initials": "FN",
+              "domain": "foxnews.com",
+              "headline": "Five people killed during fire at Russia's main nuclear weapons research center",
+              "url": "https://www.foxnews.com/world/five-people-killed-fire-russias-main-nuclear-weapons-research-center"
             }
           ]
         },
         {
-          "id": "global-9",
-          "neutralHeadline": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
-          "neutralSummary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+          "id": "global-8",
+          "neutralHeadline": "Human remains found after shark attack on surfer in Australia",
+          "neutralSummary": "Human remains found after shark attack on surfer in Australia&nbsp;&nbsp;DW.comSurfer dies in shark attack in eastern Australia&nbsp;&nbsp;BBCSurfer in his 20s killed in suspected shark attack on NSW south coast&nbsp;&nbsp;The GuardianLocal surfer killed in suspected shark attack on NSW south coast&",
           "versions": [
             {
               "political": "left",
@@ -260,17 +235,42 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
-              "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+              "headline": "Surfer dies in shark attack in eastern Australia",
+              "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
             },
             {
+              "political": "center",
+              "tone": "pessimistic",
+              "source": "DW.com",
+              "initials": "D",
+              "domain": "news.google.com",
+              "headline": "Human remains found after shark attack on surfer in Australia",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR00ydFhhUnZyNnktUGRCZWo1bEtlYXhRWmYzMnZBaDBQaTNVV3VJYzNxZ2J3MUk3b3BaVEpBTFFiT2ZVX2gzQkxfVHJ1OXQybklHVTQ4UVZyS3Z4UFBGM1Q0UTBTcDJUYVpHbndJM2FJY1ZtdWdNcHJGSk5nSjFPbGhPS2JoRUJiRFZoVHo1akhnbURqNUl4a3pB0gGaAUFVX3lxTE1zRnFTSmtPUTFRbDdmcGcyMjVjMklpbXF3Y1FjNGk0UVlhVk9keEJ1MW9wUkZlRV9MaTZ2ZE1meUdrUU9jb1JSOFM0aTVuVkxVa2pBWWtxMU01M0RmTUtjT3lVZXVOaXVWb0hhRjhERWgxalF1Tk1OWmRGRE9JaWtFOW9jZUUtbW4wSWFSc29GMjIweF92U016REE?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "global-9",
+          "neutralHeadline": "At least five killed in Pakistan mine attack, dozens still held hostage",
+          "neutralSummary": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists.  Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950",
+          "versions": [
+            {
               "political": "left",
-              "tone": "neutral",
-              "source": "Al Jazeera",
-              "initials": "AJ",
-              "domain": "aljazeera.com",
-              "headline": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-              "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss"
+              "tone": "pessimistic",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "center",
+              "tone": "pessimistic",
+              "source": "France 24",
+              "initials": "F24",
+              "domain": "france24.com",
+              "headline": "At least five killed in Pakistan mine attack, dozens still held hostage",
+              "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
             }
           ]
         }
@@ -281,17 +281,26 @@
       "stories": [
         {
           "id": "us-1",
-          "neutralHeadline": "Fort Hood shooter Nidal Hasan executed by firing squad",
-          "neutralSummary": "The U.S. military on Saturday carried out the firing squad execution of convicted Fort Hood shooter, former Army Maj. Nidal Hasan, after the Supreme Court minutes earlier refused to halt the event. Hasan, 56, was executed shortly after 1 p.m. CST at Fort Hood, Texas, the Army confirmed, at the same",
+          "neutralHeadline": "Fort Hood shooter’s attorney calls execution a ‘barbaric and politicized spectacle’",
+          "neutralSummary": "The attorney for Fort Hood shooter Nidal Hasan denounced the former Army major’s execution by firing squad Saturday, calling it unlawful after last-minute legal attempts to halt the execution failed. “I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consum",
           "versions": [
             {
               "political": "left",
-              "tone": "pessimistic",
+              "tone": "neutral",
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Fort Hood Shooter Executed By Firing Squad In Grim New Milestone",
+              "url": "https://www.huffpost.com/entry/fort-hood-shooter-executed-by-firing-squad_n_6b12e743e4b0a5ac15f8be0d"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
               "source": "New York Times",
               "initials": "NYT",
               "domain": "nytimes.com",
-              "headline": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-              "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
+              "headline": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+              "url": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html"
             },
             {
               "political": "left",
@@ -308,26 +317,17 @@
               "source": "The Hill",
               "initials": "TH",
               "domain": "thehill.com",
-              "headline": "Fort Hood shooter Nidal Hasan executed by firing squad",
-              "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/"
+              "headline": "Fort Hood shooter’s attorney calls execution a ‘barbaric and politicized spectacle’",
+              "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
             },
             {
               "political": "right",
               "tone": "neutral",
-              "source": "NY Post",
-              "initials": "NYP",
-              "domain": "nypost.com",
-              "headline": "Trump reacts to execution of ‘vicious murderer’ Nidal Hasan for Fort Hood massacre: ‘Act of Justice’",
-              "url": "https://nypost.com/2026/12/05/us-news/trump-reacts-to-execution-of-vicious-murderer-nidal-hasan-for-fort-hood-massacre-act-of-justice/"
-            },
-            {
-              "political": "right",
-              "tone": "pessimistic",
               "source": "Washington Examiner",
               "initials": "WE",
               "domain": "washingtonexaminer.com",
-              "headline": "Army executes Fort Hood shooter Nidal Hasan, the first military execution in 65 years",
-              "url": "https://www.washingtonexaminer.com/policy/defense/4823622/army-execute-nidal-hasan-first-military-execution-65-years/"
+              "headline": "Witnesses recount execution of Fort Hood shooter Nidal Hasan",
+              "url": "https://www.washingtonexaminer.com/news/crime/4824373/witnesses-recount-execution-fort-hood-shooter-nidal-hasan/"
             },
             {
               "political": "right",
@@ -342,8 +342,8 @@
         },
         {
           "id": "us-2",
-          "neutralHeadline": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
-          "neutralSummary": "Why Waltz's move from the U.N. to press secretary is actually a promotion&nbsp;&nbsp;AxiosTrump picks UN Ambassador Mike Waltz as press secretary&nbsp;&nbsp;WBAL-TVWho is Mike Waltz, ousted national security adviser turned press secretary?&nbsp;&nbsp;The HillFive Things to Know about Mike Waltz, Tru",
+          "neutralHeadline": "Who is Mike Waltz, ousted national security adviser turned press secretary?",
+          "neutralSummary": "President Trump on Friday announced U.S. Ambassador to the United Nations Mike Waltz is going to be the next White House press secretary starting in January 2027. Waltz’s appointment comes after the position was left vacant following the departure of former press secretary Katie Zacharia,&#160;who l",
           "versions": [
             {
               "political": "left",
@@ -351,26 +351,17 @@
               "source": "HuffPost",
               "initials": "HP",
               "domain": "huffpost.com",
-              "headline": "Trump Picks UN Ambassador Mike Waltz, Who Added A Journalist To A Signal Chat, As Press Secretary",
-              "url": "https://www.huffpost.com/entry/trump-waltz-press-secretary_n_6b13940ce4b0a5ac15fa0b9c"
+              "headline": "Mike Waltz Vows To Be A Fighter For Trump As The Next Press Secretary",
+              "url": "https://www.huffpost.com/entry/mike-waltz-fighter-trump-press-secretary_n_6b14ddf5e4b0a5ac15fa1d60"
             },
             {
               "political": "left",
               "tone": "neutral",
-              "source": "New York Times",
-              "initials": "NYT",
-              "domain": "nytimes.com",
-              "headline": "Trump Chooses Michael Waltz to Be White House Press Secretary",
-              "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Axios",
-              "initials": "AX",
-              "domain": "news.google.com",
-              "headline": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBTk1HMWsxOFNLM0I2VWE4bU41MlZaeWpRUnJaVk0yTzZSVVcxdnJvTWZQbU1mZDg2XzlDVFRONjdDUlFmRnA0N0VKc0NWbTUtRTRmaVVXbnJkTm9jTkQ4ZUQwN01aUEJGcmJqN2tBWXZBWC1KYkdDN1Zn?oc=5"
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "What you need to know about new White House press secretary Mike Waltz",
+              "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
             },
             {
               "political": "center",
@@ -389,22 +380,40 @@
               "domain": "foxnews.com",
               "headline": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
               "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "NY Post",
+              "initials": "NYP",
+              "domain": "nypost.com",
+              "headline": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
+              "url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Daily Wire",
+              "initials": "DW",
+              "domain": "dailywire.com",
+              "headline": "Trump Makes Surprise Pick For New White House Press Secretary",
+              "url": "https://www.dailywire.com/news/trump-makes-surprise-pick-for-new-white-house-press-secretary"
             }
           ]
         },
         {
           "id": "us-3",
-          "neutralHeadline": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
-          "neutralSummary": "Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.",
+          "neutralHeadline": "Fox News Reporter Calls It ‘An Honor’ To Cover ‘Historical Execution’ At Fort Hood",
+          "neutralSummary": "Lucas Tomlinson will be one of only two media witnesses to the firing squad execution.",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "New York Times",
-              "initials": "NYT",
-              "domain": "nytimes.com",
-              "headline": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
-              "url": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html"
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Fox News Reporter Calls It ‘An Honor’ To Cover ‘Historical Execution’ At Fort Hood",
+              "url": "https://www.huffpost.com/entry/fox-news-reporter-lucas-tomlinson-an-honor-historical-execution-fort-hood_n_6b143e95e4b0a71739b222bc"
             },
             {
               "political": "left",
@@ -412,8 +421,8 @@
               "source": "Washington Post",
               "initials": "WP",
               "domain": "washingtonpost.com",
-              "headline": "The Post is at Fort Hood, where the Army briefed media on the planned execution",
-              "url": "https://www.washingtonpost.com/nation/2026/12/05/post-is-fort-hood-where-army-briefed-media-planned-execution/"
+              "headline": "Fort Hood shooting survivors describe finding closure, justice after execution",
+              "url": "https://www.washingtonpost.com/nation/2026/12/05/fort-hood-shooting-survivors-describe-finding-closure-justice-after-execution/"
             },
             {
               "political": "right",
@@ -428,8 +437,8 @@
         },
         {
           "id": "us-4",
-          "neutralHeadline": "President Trump renames San Bernardino National Forest after John Wayne",
-          "neutralSummary": "President Trump renames San Bernardino National Forest after John Wayne&nbsp;&nbsp;Los Angeles TimesTrump renames California forest for John Wayne days after airport name change&nbsp;&nbsp;BBCWhat John Wayne’s biographer says about the latest debate over the Duke&nbsp;&nbsp;Los Angeles TimesTrump's",
+          "neutralHeadline": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+          "neutralSummary": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County&nbsp;&nbsp;Los Angeles TimesTrump renames California forest for John Wayne days after airport name change&nbsp;&nbsp;BBCRenaming of San Bernardino National Forest, Santiago Peak for John Wayne is praised, criticize",
           "versions": [
             {
               "political": "left",
@@ -441,13 +450,22 @@
               "url": "https://www.washingtonpost.com/nation/2026/12/05/trump-announces-john-wayne-national-forest-response-airport-name-change/"
             },
             {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+              "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
+            },
+            {
               "political": "center",
               "tone": "neutral",
               "source": "Los Angeles Times",
               "initials": "LA",
               "domain": "news.google.com",
-              "headline": "President Trump renames San Bernardino National Forest after John Wayne",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVZES3VwRlUyeTk5dG80cUFyVGdJMWtBdkVfVHZSUVpzTzNsWEhuWWVjZk1PZ2RFbkcxYWxZaWpjd2ZBYUt5cFFWR0RKUTBnYlg2SlEzWUI3bWdoYzRnTWpZeTRVRmRMLXJEaUNORFJlbmV2TUF2czVCUWpfQVlBdGM5eFVxUFRFY182TEFkTDJVUWtmME1pVXJLSWxWNzB5Y1NEczRVbUJma1NkM3QyLS1LMnJsS09BZHZaanZVLVk?oc=5"
+              "headline": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaVN0QThVUXpkcjdfSkR5UU8wanV3SXVzQUFDMjM5M1d5Y09TRk5SOXd1aEJkMmlsdUJ5ZlhsY1dZQXpCVkFBa2FubmFGazJBN05pMHVaX1ZVQ2RsV0hSSnJOUnQxYUZHbUVyX1Y0R3U5d2kzVV84a29JU2ZCUGw1NmhtYnZtbVVlNHc?oc=5"
             },
             {
               "political": "right",
@@ -455,8 +473,8 @@
               "source": "Fox News",
               "initials": "FN",
               "domain": "foxnews.com",
-              "headline": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
-              "url": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne"
+              "headline": "Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California",
+              "url": "https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california"
             },
             {
               "political": "right",
@@ -471,8 +489,8 @@
         },
         {
           "id": "us-5",
-          "neutralHeadline": "Trump Awards Posthumous Pardon To Celebrated Singer Billie Holiday",
-          "neutralSummary": "Holiday is broadly viewed as one of America’s greatest jazz and swing artists of the 20th century.",
+          "neutralHeadline": "Abdul El-Sayed, Incoming U.S. Senator From Michigan, Agrees To Book Deal",
+          "neutralSummary": "Sen.-elect Abdul El-Sayed of Michigan, who has become one of the country’s most prominent Democrats even before taking office, has a book deal.",
           "versions": [
             {
               "political": "left",
@@ -480,24 +498,24 @@
               "source": "HuffPost",
               "initials": "HP",
               "domain": "huffpost.com",
-              "headline": "Trump Awards Posthumous Pardon To Celebrated Singer Billie Holiday",
-              "url": "https://www.huffpost.com/entry/trump-pardons-billie-holiday_n_6b132e88e4b0a71739b1f71b"
+              "headline": "Abdul El-Sayed, Incoming U.S. Senator From Michigan, Agrees To Book Deal",
+              "url": "https://www.huffpost.com/entry/abdul-el-sayed-book-deal_n_6b14b97de4b0a71739b228ae"
             },
             {
-              "political": "left",
+              "political": "right",
               "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
-              "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
+              "source": "NY Post",
+              "initials": "NYP",
+              "domain": "nypost.com",
+              "headline": "Michigan Sen.-elect Abdul El-Sayed agrees to book deal",
+              "url": "https://nypost.com/2026/12/06/us-news/michigan-sen-elect-abdul-el-sayed-agrees-to-book-deal/"
             }
           ]
         },
         {
           "id": "us-6",
-          "neutralHeadline": "CNN Legal Analyst Shreds Jensen Huang's 'Implausible' Testimony: 'Such A Disaster'",
-          "neutralSummary": "Elie Honig tore into the Nvidia CEO by highlighting several reported facts on Friday that appeared to contradict Huang’s testimony a day prior.",
+          "neutralHeadline": "Rachel Maddow Spots 1 Apparent 'Christmas Miracle' In Jensen Huang Scandal",
+          "neutralSummary": "The MS NOW host added that the welcome surprise came “a little early.”",
           "versions": [
             {
               "political": "left",
@@ -505,50 +523,9 @@
               "source": "HuffPost",
               "initials": "HP",
               "domain": "huffpost.com",
-              "headline": "CNN Legal Analyst Shreds Jensen Huang's 'Implausible' Testimony: 'Such A Disaster'",
-              "url": "https://www.huffpost.com/entry/cnn-legal-analyst-elie-honig-shreds-jensen-huang-implausible-senate-testimony-disaster_n_6b12f538e4b0113c43a9d8f3"
+              "headline": "Rachel Maddow Spots 1 Apparent 'Christmas Miracle' In Jensen Huang Scandal",
+              "url": "https://www.huffpost.com/entry/rachel-maddow-christmas-miracle-jensen-huang-nvidia-scandal_n_6b1468b7e4b0a5ac15fa186d"
             },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "New York Times",
-              "initials": "NYT",
-              "domain": "nytimes.com",
-              "headline": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-              "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html"
-            }
-          ]
-        },
-        {
-          "id": "us-7",
-          "neutralHeadline": "Jensen Huang does not recall",
-          "neutralSummary": "Jensen Huang does not recall&nbsp;&nbsp;TechCrunchIn Interview With Lawmakers, Nvidia’s C.E.O. Said ‘I Do Not Recall’ 138 Times&nbsp;&nbsp;The New York TimesWhite House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance&nbsp;&nbsp;Politico5 new details from Huang’s closed-door Hous",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Vox",
-              "initials": "VOX",
-              "domain": "vox.com",
-              "headline": "Even Trump is getting nervous about Jensen Huang",
-              "url": "https://www.vox.com/the-logoff-newsletter-trump/513210/jensen-huang-hearing-trump-nvidia-questions"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "TechCrunch",
-              "initials": "T",
-              "domain": "news.google.com",
-              "headline": "Jensen Huang does not recall",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dTloLXN3b0JMeDhaY2pxZGlHeWg5UG5JbE1BMk4weVR3dGRpSU8wVXpnX1Exb0loVV9xNVJqNUd1Zm1fS2JDZGNxYjZ0LXU2SGdrYkVMWWg4MW1kMW9aQTNTTFMxcVdzUF85RzIzeTk?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "us-8",
-          "neutralHeadline": "Jensen Huang&#8217;s nightmare before Christmas",
-          "neutralSummary": "This story appeared in&#160;Today, Explained,&#160;a daily newsletter that helps you understand the most compelling news and stories of the day.&#160;Subscribe here. Much like another famous businessman forced to endure a succession of pre-holiday trials before he could be redeemed, Jensen Huang has",
-          "versions": [
             {
               "political": "left",
               "tone": "neutral",
@@ -557,31 +534,22 @@
               "domain": "vox.com",
               "headline": "Jensen Huang&#8217;s nightmare before Christmas",
               "url": "https://www.vox.com/today-explained-newsletter/513029/jensen-huang-senate-hearing"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Washington Post",
-              "initials": "WP",
-              "domain": "washingtonpost.com",
-              "headline": "Jensen Huang will testify to House Intelligence Committee on Thursday",
-              "url": "https://www.washingtonpost.com/nation/2026/12/05/jensen-huang-will-testify-house-intelligence-committee-thursday/"
             }
           ]
         },
         {
-          "id": "us-9",
-          "neutralHeadline": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
-          "neutralSummary": "Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.",
+          "id": "us-7",
+          "neutralHeadline": "Kristi Noem Finalizes Divorce From Husband Of 34 Years",
+          "neutralSummary": "The former Homeland Security Secretary filed for divorce earlier this year on the grounds of “irreconcilable differences” after questions arose about the nature of her relationship with a top adviser.",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "New York Times",
-              "initials": "NYT",
-              "domain": "nytimes.com",
-              "headline": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
-              "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html"
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Kristi Noem Finalizes Divorce From Husband Of 34 Years",
+              "url": "https://www.huffpost.com/entry/kristi-noem-finalizes-divorce_n_6b134f87e4b0113c43ab3fb0"
             },
             {
               "political": "right",
@@ -589,8 +557,58 @@
               "source": "Washington Examiner",
               "initials": "WE",
               "domain": "washingtonexaminer.com",
-              "headline": "Nidal Hasan lawyers appeal to Supreme Court to stay execution",
-              "url": "https://www.washingtonexaminer.com/news/supreme-court/4824299/nidal-hasan-lawyer-appeal-supreme-court-stay-execution/"
+              "headline": "Kristi Noem divorce finalized months after husband photo scandal and DHS firing",
+              "url": "https://www.washingtonexaminer.com/news/4824358/kristi-noem-divorce-finalized-husband-dhs-scandals/"
+            }
+          ]
+        },
+        {
+          "id": "us-8",
+          "neutralHeadline": "US military investigating if friendly fire downed F-16 near Iran",
+          "neutralSummary": "U.S. military officials are investigating whether friendly fire downed the U.S. military F-16 fighter jet which went down into the Strait of Hormuz on Friday, a source familiar with the matter, who spoke on condition of anonymity, told The Hill on Saturday.  A Pentagon official did not disclose the",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "New York Times",
+              "initials": "NYT",
+              "domain": "nytimes.com",
+              "headline": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
+              "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "The Hill",
+              "initials": "TH",
+              "domain": "thehill.com",
+              "headline": "US military investigating if friendly fire downed F-16 near Iran",
+              "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
+            }
+          ]
+        },
+        {
+          "id": "us-9",
+          "neutralHeadline": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+          "neutralSummary": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says&nbsp;&nbsp;PBSICE officer shoots man at San Antonio shopping center, police say&nbsp;&nbsp;CNNProtesters Call for Change After Latest ICE Shooting in Texas&nbsp;&nbsp;The New York TimesMan shot by ICE o",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Washington Post",
+              "initials": "WP",
+              "domain": "washingtonpost.com",
+              "headline": "Man in critical condition after shooting by ICE officer in San Antonio",
+              "url": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "PBS",
+              "initials": "P",
+              "domain": "news.google.com",
+              "headline": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT09KTkhuV3Vrd0NyWERvTTRjdTVTal9ObDhzRFUwSjVrY2tqWGszLW1GeDZFXzcyTm0xV3p4eXozeVNaNHdrZHBXNDNOT2pwUmZKMEpWV3lJeU9ZMlNxZlJIMmo0cXNZMURBTGlzWllWQ1lreUhoMHJvZW5teEM1VUVEMGtjdU11MWY4R2hqVVR6d044c0dQcGdETG1WMnAzbUUyY0d3eFE0SlY4U1JISlJwcGVYUERFOHdzSXRlRE9WQlpZLUI3Y2tYYUg?oc=5"
             }
           ]
         }
@@ -601,8 +619,8 @@
       "stories": [
         {
           "id": "singapore-1",
-          "neutralHeadline": "Pomelo drink, tour of Ipoh old town: PM Wong, Malaysia PM Anwar’s friendship on display at retreat",
-          "neutralSummary": "Ipoh holds special meaning for PM Wong as his late father spent his formative years there.",
+          "neutralHeadline": "Man arrested for drink driving after accident on Cantonment Road",
+          "neutralSummary": "He was trapped in his car, and SCDF officers freed him using rescue equipment.",
           "versions": [
             {
               "political": "center",
@@ -610,74 +628,40 @@
               "source": "Straits Times",
               "initials": "ST",
               "domain": "straitstimes.com",
-              "headline": "Pomelo drink, tour of Ipoh old town: PM Wong, Malaysia PM Anwar’s friendship on display at retreat",
-              "url": "https://www.straitstimes.com/singapore/politics/pomelo-drink-tour-of-ipoh-old-town-pm-wong-malaysia-pm-anwars-friendship-on-display-at-retreat"
+              "headline": "Man arrested for drink driving after accident on Cantonment Road",
+              "url": "https://www.straitstimes.com/singapore/man-arrested-for-drink-driving-after-accident-along-cantonment-road"
             },
             {
               "political": "center",
               "tone": "neutral",
-              "source": "CNA",
-              "initials": "CNA",
-              "domain": "channelnewsasia.com",
-              "headline": "Watch: Singapore PM Wong and Malaysia PM Anwar hold joint press conference in Ipoh",
-              "url": "https://www.channelnewsasia.com/asia/singapore-malaysia-lawrence-wong-anwar-ibrahim-leaders-retreat-ipoh-6603806"
+              "source": "AP",
+              "initials": "AP",
+              "domain": "news.google.com",
+              "headline": "Driver trapped in overturned car outside Pinnacle@Duxton, arrested for drink-driving",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXpPWmdjWWNqV0VIUjJBOVdXMWdIaUU2X0UzZ01sRFAza1FmV2FhVW44SlJLaHp4U2c4YkRvelhfalRKVm5CbjBtQVc0cGdRcGlwendoaVQtOEt5UEE0N2Z0eUN2VVdISzZva2hfc3RWaUtaMU44NGc5alQwQ2lRcWEwMjBQaFFORnRycFlVTXFveHNZcURoQks3YXN4emhCVV84b212MUVUUHNITHotMg?oc=5"
             }
           ]
         },
         {
           "id": "singapore-2",
-          "neutralHeadline": "SIA, Malaysia Airlines to let travellers switch to earlier flights on S’pore-KL route from 2027",
-          "neutralSummary": "Prime Minister Lawrence Wong described it as an “enhanced fare arrangement”.",
+          "neutralHeadline": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions",
+          "neutralSummary": "Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah have been instructed to ascertain the impact of United States chip export restrictions on Malaysia’s semiconductor industry.",
           "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "SIA, Malaysia Airlines to let travellers switch to earlier flights on S’pore-KL route from 2027",
-              "url": "https://www.straitstimes.com/singapore/politics/more-convenience-for-flights-between-spore-and-kl-from-early-2027"
-            },
             {
               "political": "center",
               "tone": "neutral",
               "source": "CNA",
               "initials": "CNA",
               "domain": "channelnewsasia.com",
-              "headline": "SIA, Malaysia Airlines to let eligible passengers switch to earlier flights across carriers on Singapore-KL route from 2027",
-              "url": "https://www.channelnewsasia.com/singapore/sia-malaysia-airlines-singapore-kl-flights-6606361"
+              "headline": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions",
+              "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-chooses-ministers-assess-impact-us-chip-restrictions-6607561"
             }
           ]
         },
         {
           "id": "singapore-3",
-          "neutralHeadline": "US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong",
-          "neutralSummary": "PM Anwar raised the possibility of a joint strategy to deal with chip restrictions.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "US tariffs, chip curbs make rationale for Johor-Singapore SEZ more compelling: PM Wong",
-              "url": "https://www.straitstimes.com/singapore/us-tariffs-chip-curbs-make-rationale-for-johor-singapore-sez-more-compelling-pm-wong"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "CNA",
-              "initials": "CNA",
-              "domain": "news.google.com",
-              "headline": "Case for Johor-Singapore SEZ 'more compelling' in uncertain global trade environment: PM Wong",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYmFXT0JWRVl3RVBNcTI3YnZSOWlfOURQLUVsaTRVYnVGd2RpTGIzRUNPZzVUZ3NraGlYeS1iaGdNUlU3VmVTZERvUjlsSDlmSFFGODZFQXVKUk90TGVkME9pNWtEeWRsTGZ1OE9na3V0MWt5X2ZoUGZQbWVoR0I0Q1l1TVcyN2tPdWhPOXhZSmlycGJqOW8zZ2lIOTZuYXVPam1rbjFTdmVDWVFoMmc?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "singapore-4",
-          "neutralHeadline": "Five people killed, 14 wounded in attack at Pakistan mine",
-          "neutralSummary": "Australian Foreign Ministry confirmed two of its nationals were among around 30 hostages seized at the&nbsp;Canadian-operated Reko Diq mining project in Balochistan.&nbsp;",
+          "neutralHeadline": "Eight civilians killed in Pakistan mine attack, including three foreigners",
+          "neutralSummary": "Pakistan's foreign ministry confirmed that one Australian and two South Africans were among those killed at the&nbsp;Canadian-operated Reko Diq mining project in Balochistan.&nbsp;",
           "versions": [
             {
               "political": "center",
@@ -685,7 +669,7 @@
               "source": "CNA",
               "initials": "CNA",
               "domain": "channelnewsasia.com",
-              "headline": "Five people killed, 14 wounded in attack at Pakistan mine",
+              "headline": "Eight civilians killed in Pakistan mine attack, including three foreigners",
               "url": "https://www.channelnewsasia.com/asia/pakistan-mine-attack-hostages-australia-6606631"
             },
             {
@@ -700,25 +684,50 @@
           ]
         },
         {
-          "id": "singapore-5",
-          "neutralHeadline": "Malaysia considers delaying start of school year for some students after exam paper leak",
-          "neutralSummary": "Malaysia’s 2027 school year is scheduled to begin nationwide on Jan 4, a week before the rescheduled national examinations.",
+          "id": "singapore-4",
+          "neutralHeadline": "‘I don’t believe a word that you say’: 5 takeaways from Nvidia CEO Jensen Huang’s Senate hearing",
+          "neutralSummary": "‘I don’t believe a word that you say’: 5 takeaways from Nvidia CEO Jensen Huang’s Senate hearing&nbsp;&nbsp;The Business TimesJensen Huang's Senate grilling may be just a preview for what big tech has coming&nbsp;&nbsp;BBCLawyers suing Nvidia seize ‘gold mine’ in CEO Jensen Huang’s US senate testimo",
           "versions": [
             {
               "political": "center",
               "tone": "neutral",
-              "source": "CNA",
-              "initials": "CNA",
-              "domain": "channelnewsasia.com",
-              "headline": "Malaysia considers delaying start of school year for some students after exam paper leak",
-              "url": "https://www.channelnewsasia.com/asia/malaysia-delays-school-year-2027-exam-paper-leak-6604136"
+              "source": "Business Times",
+              "initials": "BT",
+              "domain": "news.google.com",
+              "headline": "‘I don’t believe a word that you say’: 5 takeaways from Nvidia CEO Jensen Huang’s Senate hearing",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORHNiX01rdXlEZzZLOVY1OFRNc0owYUxDM0dld3dxRlVuaGZJT1V2Tm0xZmt6Q0toODg3U0JLZHBheWNodS0tVkNYMnNlM212YnVKNjkzMXVpMFdJUmtGRTFaWkFiaGdrVGdmRTJnOE5NU3lFTVV6MkhIV0VxbWhXN3lxdnJRTEVVNExkU2kxRk1CR1BVWG80NWVmZUpuVGhDazZxTERsQm5QOFZzN2s3RjZiRHNYZ3NIcmtmSDE3cTJkYTNrR3htTDQ0Y0ZLQQ?oc=5"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "id": "singapore-5",
+          "neutralHeadline": "Reigning Miss World 2026 joins S’pore charities to raise funds for youth mental health",
+          "neutralSummary": "Mola was in attendance as part of her support for the Beauty with a Purpose humanitarian cause.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Straits Times",
+              "initials": "ST",
+              "domain": "straitstimes.com",
+              "headline": "Reigning Miss World 2026 joins S’pore charities to raise funds for youth mental health",
+              "url": "https://www.straitstimes.com/singapore/community/reigning-miss-world-2026-joins-spore-charities-to-raise-funds-for-youth-mental-health"
             }
           ]
         },
         {
           "id": "singapore-6",
-          "neutralHeadline": "25 years, 2,000 scholars. How are A*STAR scholarships helping to develop S’pore’s scientific talent?",
-          "neutralSummary": "Almost 80% of scholarship recipients still contribute to Singapore across areas such as research and industry.",
+          "neutralHeadline": "Man under investigation for allegedly inserting power bank into beverage container return machine",
+          "neutralSummary": "If found guilty, the man could face imprisonment of up to two years, a fine, or both for mischief.",
           "versions": [
             {
               "political": "center",
@@ -726,15 +735,15 @@
               "source": "Straits Times",
               "initials": "ST",
               "domain": "straitstimes.com",
-              "headline": "25 years, 2,000 scholars. How are A*STAR scholarships helping to develop S’pore’s scientific talent?",
-              "url": "https://www.straitstimes.com/singapore/25-years-2000-scholars-how-are-astar-scholarships-helping-to-develop-spores-scientific-talent"
+              "headline": "Man under investigation for allegedly inserting power bank into beverage container return machine",
+              "url": "https://www.straitstimes.com/singapore/man-under-investigation-for-allegedly-inserting-power-bank-into-beverage-container-return-machine"
             }
           ]
         },
         {
           "id": "singapore-7",
-          "neutralHeadline": "Pay for goods or bills with an AI agent? Improve consumer literacy first, say experts",
-          "neutralSummary": "Principles used to assess consumers’ risk appetite for investment products could also be applied to agentic payments.",
+          "neutralHeadline": "Man arrested for drug-related offences after car smashes into road divider in Joo Chiat",
+          "neutralSummary": "Police said he was suspected of drug-related offences and driving under the influence of drugs.",
           "versions": [
             {
               "political": "center",
@@ -742,15 +751,15 @@
               "source": "Straits Times",
               "initials": "ST",
               "domain": "straitstimes.com",
-              "headline": "Pay for goods or bills with an AI agent? Improve consumer literacy first, say experts",
-              "url": "https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts"
+              "headline": "Man arrested for drug-related offences after car smashes into road divider in Joo Chiat",
+              "url": "https://www.straitstimes.com/singapore/man-arrested-for-drug-related-offences-after-car-smashes-into-road-divider-in-joo-chiat"
             }
           ]
         },
         {
           "id": "singapore-8",
-          "neutralHeadline": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
-          "neutralSummary": "Local banks DBS, OCBC and UOB have all warned customers against sharing their banking credentials with AI agents.",
+          "neutralHeadline": "S’pore employers more biased against working mums and dads than they realise: Study",
+          "neutralSummary": "Candidates identified as parents were 3.2 percentage points less likely to be hired.",
           "versions": [
             {
               "political": "center",
@@ -758,15 +767,15 @@
               "source": "Straits Times",
               "initials": "ST",
               "domain": "straitstimes.com",
-              "headline": "OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use",
-              "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use"
+              "headline": "S’pore employers more biased against working mums and dads than they realise: Study",
+              "url": "https://www.straitstimes.com/singapore/parenting-education/spore-employers-more-biased-against-working-mums-and-dads-than-they-realise-study"
             }
           ]
         },
         {
           "id": "singapore-9",
-          "neutralHeadline": "It’s boom time for EV brands, but car buyers need better protections when dealerships fold",
-          "neutralSummary": "Without an official representative, owners may not have access to proper aftersales services.",
+          "neutralHeadline": "4,000 children in S’pore have a parent in jail; new process to help families with kin behind bars",
+          "neutralSummary": "Proactively reaching out to these families to offer help is important, as they may not know where to seek aid.",
           "versions": [
             {
               "political": "center",
@@ -774,8 +783,8 @@
               "source": "Straits Times",
               "initials": "ST",
               "domain": "straitstimes.com",
-              "headline": "It’s boom time for EV brands, but car buyers need better protections when dealerships fold",
-              "url": "https://www.straitstimes.com/singapore/transport/its-boom-time-for-ev-brands-but-car-buyers-need-better-protections-when-dealerships-fold"
+              "headline": "4,000 children in S’pore have a parent in jail; new process to help families with kin behind bars",
+              "url": "https://www.straitstimes.com/singapore/community/4000-children-in-spore-have-a-parent-in-jail-new-process-to-help-families-with-kin-behind-bars"
             }
           ]
         }
@@ -786,8 +795,8 @@
       "stories": [
         {
           "id": "india-1",
-          "neutralHeadline": "\"Trump Loves Dictators\": Foreign Policy Expert Fareed Zakaria To NDTV",
-          "neutralSummary": "Zakaria argued that this preference was also visible in Trump's dealings with European leaders.",
+          "neutralHeadline": "'No gasp, no cry': Eyewitness recounts Nidal Hasan's execution",
+          "neutralSummary": "'No gasp, no cry': Eyewitness recounts Nidal Hasan's execution",
           "versions": [
             {
               "political": "left",
@@ -795,40 +804,17 @@
               "source": "NDTV",
               "initials": "NDTV",
               "domain": "ndtv.com",
-              "headline": "\"Trump Loves Dictators\": Foreign Policy Expert Fareed Zakaria To NDTV",
-              "url": "https://www.ndtv.com/world-news/trump-loves-dictators-foreign-policy-expert-fareed-zakaria-to-ndtv-12423085#publisher=newsstand"
-            }
-          ]
-        },
-        {
-          "id": "india-2",
-          "neutralHeadline": "Fort Hood shooter executed by firing squad in first US military execution since 1961",
-          "neutralSummary": "Nidal Malik Hasan was executed by firing squad at Fort Hood, Texas, for killing 13 people in 2009. His execution marked the first military execution since 1961 and the only firing squad execution since World War II. Around 70 people attended the execution, which did not include details made public.",
-          "versions": [
+              "headline": "'Paid Price For His Sin': Fort Hood Survivor On Nidal Hasan's Execution",
+              "url": "https://www.ndtv.com/world-news/nidal-hasans-execution-fort-hood-shooter-survivor-says-paid-price-for-his-sin-12423663#publisher=newsstand"
+            },
             {
               "political": "center",
               "tone": "neutral",
               "source": "Times of India",
               "initials": "TOI",
               "domain": "timesofindia.indiatimes.com",
-              "headline": "Fort Hood shooter executed by firing squad in first US military execution since 1961",
-              "url": "https://timesofindia.indiatimes.com/world/us/nidal-hasan-executed-by-firing-squad-at-fort-hood-first-us-military-execution-since-1961/articleshow/136489071.cms"
-            }
-          ]
-        },
-        {
-          "id": "india-3",
-          "neutralHeadline": "States scramble to be first to ratify delimitation-women quota bill",
-          "neutralSummary": "At least seven Indian states are scheduled to ratify the Constitution (132nd Amendment) Bill, 2026. This bill relates to delimitation and the women's quota, and it has been cleared by Lok Sabha and Rajya Sabha. The ratification requires approval from at least 14 out of 28 state legislatures before g",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Times of India",
-              "initials": "TOI",
-              "domain": "timesofindia.indiatimes.com",
-              "headline": "States scramble to be first to ratify delimitation-women quota bill",
-              "url": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms"
+              "headline": "'No gasp, no cry': Eyewitness recounts Nidal Hasan's execution",
+              "url": "https://timesofindia.indiatimes.com/world/us/no-gasp-no-cry-eyewitness-recounts-nidal-hasans-execution/articleshow/136495267.cms"
             },
             {
               "political": "left",
@@ -836,113 +822,217 @@
               "source": "The Hindu",
               "initials": "TH",
               "domain": "news.google.com",
-              "headline": "All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar",
-              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPelQ4QmJYMDgtNDNGYXh3cWtQNGc4NzNvSjRSdnhOOXI0a2Zrc2NfeWxUX2dkYUlyVVhOY2tqakQxN0VVWGdPZDFSYmZURlc5NlF1bFRHM0RvYUJUTURYRHdkZ1VndUFub3l3SHpKZlBiRmRQOGpXSUs4WHBiOTc1SVRjOXBIWk5UaW5DOTFFSVBDa3VyZjUxRTc5bzVvaWotTFZjM080Y3MwWWZ6dGVkUE4ydUc5S3FMa25xbWw0M29kSXowT3lheGlpTHFraGp6UTZJOVc0ZThZdlhOaHlJZURQOXNlaDYyR0Zr0gHyAUFVX3lxTFBCOU04TmxEMEwtOC1YcHdBeUhXMDhiOFgtN0VtbkFLWUt1cjBqOTF5S0pqY1BvRW9vZGJiRmQxNUxiUVdMTjlWVUNYNFZuMXdaT2RIQ0xtY2tCMERIdl80Q1FiSDcwMDQwc1Y1RFVrS3hoY19MM0w1bEUzTHVhRUpwcVkzbGZPTVRPZ0xVQ2x1Y2JRemRoQ0pub2tuM2p5ZHhwSmZkZVk3TkUtV0xfbklQMmJ3cW9rdVlnS0JLcG1CV1FFU0dRbGtvRnQ5d21JZVRhamlxM0pQMllTY09UTi1nQ0hXbXJMcC1HN0dfLTZFY1V3?oc=5"
+              "headline": "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdnNubDhUanV4by0wVG9kUnhscGRlTjlsNE9MTVY5Sjc3ZnkzalZvRVBHaTU0a053MHZQNXNDRWRiWThjdzBYM1FBVEsyVnlvVXZDOWpON1Z2UFVYNVRxWUlpT3VPWjZKYzNGejRhZzV2dHd3clF5VWN6cVpVVkI1QkpFa3RucHAzRDdRenNjdW9sWTB6eXNEb0lwQkxGUl9palBqWWFEYkxleGlFZVJhY3J2R3k1S0NXX3VWMXdIOENCR19uS0I4OERnONIB0gFBVV95cUxQajZGTGpvWTBIcEk0SVNHUjZpY3NIcEx2V0o5VDN4Y2VLbGF3eUNucUkyR211SHdwZk5CNUpxX0N2b3JsVjYtVndDTXh6OFktT0lNbzlQSmtPQVJyazJqT3dOTHNsejB3My15YmxkNHFZRHhwMWxPa2dIRV9NektBR013OFI2MHJGUlN3Z1VWeDFHWldaVTljYURSQkhQajNSQUNGT2w3aWU4WmVFTk8wakxBMjJOWDRzcVZRUmlfNXB1WDd0UXpaZk1iVUpHYTFUenc?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "india-2",
+          "neutralHeadline": "INDIA bloc excludes RJD, NCP(SP) from Winter Session planning after delimitation vote",
+          "neutralSummary": "The INDIA leaders, according to a senior Congress leader, are clear that there is little scope of doing business with the RJD and NCP(SP).",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Indian Express",
+              "initials": "IE",
+              "domain": "indianexpress.com",
+              "headline": "Maharashtra to ratify delimitation Bill in Winter Session From December 7",
+              "url": "https://indianexpress.com/article/india/maharashtra-winter-session-nagpur-delimitation-bill-ratification-432-mlas-72-mps-10993806/"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Hindustan Times",
+              "initials": "HT",
+              "domain": "hindustantimes.com",
+              "headline": "INDIA bloc excludes RJD, NCP(SP) from Winter Session planning after delimitation vote",
+              "url": "https://www.hindustantimes.com/india-news/india-bloc-excludes-rjd-ncp-sp-from-winter-session-of-parliament-planning-after-delimitation-vote-101796545624153.html"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Times of India",
+              "initials": "TOI",
+              "domain": "news.google.com",
+              "headline": "Delimitation bill's next hurdle: 14 states must ratify it before it reaches President",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd2RQaGM2S2JqbkhfaEVHRURKelE1ZDlNaE5Jd00yelNBYnVwSHJmYzNHdFNPTTVCbXd6cnBUdDFTcDhhN2QzaC1ZYWNxSm5sYmU0S0lJUmdxUFpEbkd0WlMzU2ZJTFIwckdPTElsMU8xTG9LdlVHTTFCd3p3Z0VLc3F4R3d2VzN1T0dGb0VBMW1vRXlOUDkzMS1iNGd3UGhCV3poNFhxamkyUjlRbjRBclB5VExtNmFGVXBnOUNfUE5HQU1weXY5U3o2NnJfMmtLQ25ULVlRZU8yUDNnc01pS0pXc1NiZw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "india-3",
+          "neutralHeadline": "Indian woman who travelled to UK on tourist visa found buried in London park",
+          "neutralSummary": "Indian woman who travelled to UK on tourist visa found buried in London park",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Times of India",
+              "initials": "TOI",
+              "domain": "timesofindia.indiatimes.com",
+              "headline": "Indian woman who travelled to UK on tourist visa found buried in London park",
+              "url": "https://timesofindia.indiatimes.com/world/uk/indian-woman-found-buried-in-london-park-after-arriving-on-6-month-tourist-visa-family-seeks-help-to-bring-body-home/articleshow/136495048.cms"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Hindustan Times",
+              "initials": "HT",
+              "domain": "hindustantimes.com",
+              "headline": "Indian woman found buried in London months after arriving from Gujarat; murder probe underway",
+              "url": "https://www.hindustantimes.com/india-news/indian-woman-found-buried-in-london-months-after-arriving-from-gujarat-murder-probe-underway-101796537879186.html"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "news.google.com",
+              "headline": "Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3J1cWN2WENpbHZfaW53dS1VSExrNGhTYzB5RXk5UGViNHVjLVl6emZuV05BTUlvay1pR000RjlFa2R1Nlp2bWhHOEFrSHBCQmk4dmY0cFZ6d09EcUEwU29YTGZHNmtJWmtpbjhoaHQzTG9pUEN6b1hGWEJxd200NlZsQkkzdDU1ZzBSSmJKNGw1TVc4T0JyWnprbWdmWjBZZWZ1MGdQalA5LVVXZFMzQVJEOE1vUThYQ1ZKUVBrdFlOeHRxM0g3dDNublJBRXp5ZXFHVXM2Y0Q?oc=5"
             }
           ]
         },
         {
           "id": "india-4",
-          "neutralHeadline": "Pakistan says 8 killed in attack on Reko Diq mine, claims all terrorists eliminated",
-          "neutralSummary": "Pakistan says 8 killed in attack on Reko Diq mine, claims all terrorists eliminated",
+          "neutralHeadline": "Escaped tiger spotted within Vandalur zoo’s rehabilitation centre premises: Forest Minister",
+          "neutralSummary": "The Tamil Nadu Forest Department, along with the police and wildlife experts, launched a massive search operation in and around the Vandalur area",
           "versions": [
             {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "Times of India",
-              "initials": "TOI",
-              "domain": "timesofindia.indiatimes.com",
-              "headline": "Pakistan says 8 killed in attack on Reko Diq mine, claims all terrorists eliminated",
-              "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-says-8-killed-in-terrorist-attack-on-reko-diq-mine-claims-all-terrorists-eliminated/articleshow/136486466.cms"
-            },
-            {
-              "political": "center",
+              "political": "left",
               "tone": "neutral",
-              "source": "Economic Times",
-              "initials": "ET",
-              "domain": "economictimes.indiatimes.com",
-              "headline": "Pakistan mine attack kills 8; 950 rescued",
-              "url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-8-killed-over-950-rescued-in-mine-attack-all-7-terrorists-neutralised/articleshow/136487450.cms"
+              "source": "The Hindu",
+              "initials": "TH",
+              "domain": "thehindu.com",
+              "headline": "Escaped tiger spotted within Vandalur zoo’s rehabilitation centre premises: Forest Minister",
+              "url": "https://www.thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece"
             }
           ]
         },
         {
           "id": "india-5",
-          "neutralHeadline": "64 rescued from bonded labour like condition in Bengal over past six months",
-          "neutralSummary": "These rescues were carried out by the district administration from brick kilns, fish net making units, makhana plantations and cold storage and other industrial units of the State across several districts of West Bengal.",
+          "neutralHeadline": "Ladakh polls: Cong wins 33 seats in 1st ever elections to eight hill council, BJP 10",
+          "neutralSummary": "The Congress party is leading in the elections for Ladakh's eight Autonomous Hill Development Councils. Preliminary results indicate Congress ahead in 33 of the 58 available seats. Independent candidates are leading in 11 seats, with BJP and NC following behind in 10 and 4 seats respectively. The el",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "64 rescued from bonded labour like condition in Bengal over past six months",
-              "url": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece"
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Congress Inches Closer To Big Win In Ladakh's 1st Council Polls, BJP Trails",
+              "url": "https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand"
+            },
+            {
+              "political": "center",
+              "tone": "optimistic",
+              "source": "Times of India",
+              "initials": "TOI",
+              "domain": "timesofindia.indiatimes.com",
+              "headline": "Ladakh polls: Cong wins 33 seats in 1st ever elections to eight hill council, BJP 10",
+              "url": "https://timesofindia.indiatimes.com/city/srinagar/ladakh-autonomous-hill-development-council-election-results-2026-live-updates-congress-bjp/articleshow/136496220.cms"
             }
           ]
         },
         {
           "id": "india-6",
-          "neutralHeadline": "Activists urge CM to opt for mechanical elephants in temples",
-          "neutralSummary": "Activists urge CM to opt for mechanical elephants in temples",
+          "neutralHeadline": "'India First': PM Modi joins 2026 Wrapped trend, highlights GDP to women's reservation",
+          "neutralSummary": "'India First': PM Modi joins 2026 Wrapped trend, highlights GDP to women's reservation",
           "versions": [
             {
               "political": "left",
+              "tone": "optimistic",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Women In Power, Chips: PM Modi's Spotify Wrapped-Style Recap Of 2026 Achievements",
+              "url": "https://www.ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462#publisher=newsstand"
+            },
+            {
+              "political": "center",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Activists urge CM to opt for mechanical elephants in temples",
-              "url": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece"
+              "source": "Times of India",
+              "initials": "TOI",
+              "domain": "timesofindia.indiatimes.com",
+              "headline": "'India First': PM Modi joins 2026 Wrapped trend, highlights GDP to women's reservation",
+              "url": "https://timesofindia.indiatimes.com/india/india-first-pm-modi-joins-2026-yearend-wrapped-trend-highlights-2026-milestones-from-gdp-growth-to-womens-reservation/articleshow/136495883.cms"
             }
           ]
         },
         {
           "id": "india-7",
-          "neutralHeadline": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
-          "neutralSummary": "K.S. Kandasamy and K. Vijayakarthikeyan urge the court to restrain DVAC from filing a charge sheet against them without furnishing the copies of the documents sought by them",
+          "neutralHeadline": "Israel Says It Killed Head Of Hamas' Military Wing In Airstrike",
+          "neutralSummary": "The airstrike hit an apartment building in Gaza City.",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
-              "url": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece"
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Israel Says It Killed Head Of Hamas' Military Wing In Airstrike",
+              "url": "https://www.ndtv.com/world-news/israel-says-it-killed-head-of-hamas-military-wing-nafiz-sobaih-in-airstrike-12424507#publisher=newsstand"
+            },
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "Al Jazeera",
+              "initials": "AJ",
+              "domain": "news.google.com",
+              "headline": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRFdZcnFlWmFVOC05ZGFOeW1YV2pCRzJiZS15eV9WbDhYMjF3c3hoR2NfV2o2aHQ1cjRYcExaalVfQTE5SUFIRkU4ZDI1WFpYU21Dalc3VVNQUU4zQ2NkcU9rZ2x2Ulh5NlB5dFF2QjZCVjJ1TVU0VUJpUWVsT1JQQXJRa3o3OHg2SjlEZ2JoWUNvd1l6dm5kbkVYY0ZjYnZmUUlaSVEtWjfSAa4BQVVfeXFMUHc0MGRlclpaeVR4MDM0M25RdV9GU0tBMHdSaXUyc0E4cGpsaXBZQ0pWRkRBcVlGQ0pFZ2hid1VDbkNva0dKM0RvZE9ZWVlPR040T1BST0t6M18yMFVtNm1ocHhBQVl0aW8tcjRxa0p3QkJuSzFnQ2lfV1FGREl2eGtDQjRGcS1zOVd0VlN2Ti1CWS1CaldzLUlMUmtDOXROZzk5SWt0d1hGMnRKTkdn?oc=5"
             }
           ]
         },
         {
           "id": "india-8",
-          "neutralHeadline": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-          "neutralSummary": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
+          "neutralHeadline": "Babri replica in Bengal to be renamed: Humayun Kabir after consulting CM Suvendu",
+          "neutralSummary": "Babri replica in Bengal to be renamed: Humayun Kabir after consulting CM Suvendu&nbsp;&nbsp;India TodayHumayun Kabir drops Babri Masjid name for proposed mosque in Murshidabad&nbsp;&nbsp;Telegraph IndiaGround Report: First Anniversary Of Babri Masjid Replica Construction In Bengal&nbsp;&nbsp;NDTVBab",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-              "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece"
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Babri Replica In Bengal To Be Renamed After Objection Over Name: Humayun Kabir",
+              "url": "https://www.ndtv.com/india-news/babri-replica-in-bengal-to-be-renamed-after-objection-over-name-humayun-kabir-12424145#publisher=newsstand"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Today",
+              "initials": "TD",
+              "domain": "news.google.com",
+              "headline": "Babri replica in Bengal to be renamed: Humayun Kabir after consulting CM Suvendu",
+              "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZEJMRHVfcW84WnlPWDRNZldhOGhUTjFLejhFQU1VdkZfMUhlUTlIekpsRF9QSXdCeUxob3JENHBKSy1BbUJCWWFlOVpsb082Q3huRWJsaHVTRHJXMWRKaGgtOHZPWkpXU3pZNnI3QjE1U3NQWVVZU3BfYzRrazNjNGVCRjlENlZpMnJkaHpHUHhTRDRMdEpRZ0NTU1Z1V0JCMzIxR3hmZk9adzdDdm5CLWpDTlNSa2V5djlJZDRCM0QwSkM5eU1yVDZSZjNjRkN2a0w0Ujk0YnRKOXFMa1BvY05UVjZ6Zmx3Vkx1U2ZJZFZva25zcnB5RThBZkxzNnhzdjJ6ZzU0ZVZrZWc?oc=5"
             }
           ]
         },
         {
           "id": "india-9",
-          "neutralHeadline": "Chennai Mayor launches projects for children",
-          "neutralSummary": "Chennai Mayor launches projects for children",
+          "neutralHeadline": "‘Go back’ slogans, eggs thrown at Prakash Raj’s car; actor says ‘I’ll make an omelette’",
+          "neutralSummary": "The Kothagudem police said some BJYM workers had been taken into custody and a case would be registered against them.",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Chennai Mayor launches projects for children",
-              "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece"
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "\"When Life Gives You Eggs...\": Actor Prakash Raj After Car Attacked Allegedly By BJP Workers",
+              "url": "https://www.ndtv.com/telangana-news/eggs-thrown-at-actor-prakash-rajs-car-in-telangana-allegedly-by-bjp-workers-12423883#publisher=newsstand"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Hindustan Times",
+              "initials": "HT",
+              "domain": "hindustantimes.com",
+              "headline": "‘Go back’ slogans, eggs thrown at Prakash Raj’s car; actor says ‘I’ll make an omelette’",
+              "url": "https://www.hindustantimes.com/india-news/go-back-slogans-eggs-thrown-at-prakash-raj-s-car-actor-says-i-ll-make-an-omelette-101796534696072.html"
             }
           ]
         }
