@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T07:56:47.728182+00:00",
+  "generatedAt": "2026-12-26T17:57:42.415834+00:00",
   "regions": {
     "global": {
       "name": "Global",
       "stories": [
         {
           "id": "global-1",
-          "neutralHeadline": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
-          "neutralSummary": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says&nbsp;&nbsp;CBS NewsRussia Hammers Kyiv Minutes After Cease-Fire Ends&nbsp;&nbsp;The New York TimesUkraine: Russian missiles hit Kyiv as Christmas truce ends&nbsp;&nbsp;DW.comRussian missiles and drones pummel Ukraine as Chr",
+          "neutralHeadline": "Ex PM Hasina to return to Bangladesh on Monday",
+          "neutralSummary": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two years in exile in India, is facing a death sentence in Bangladesh over her role i",
           "versions": [
             {
               "political": "left",
@@ -15,17 +15,135 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+              "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+              "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "Al Jazeera",
+              "initials": "AJ",
+              "domain": "aljazeera.com",
+              "headline": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
             },
             {
               "political": "center",
+              "tone": "pessimistic",
+              "source": "France 24",
+              "initials": "F24",
+              "domain": "france24.com",
+              "headline": "Ex PM Hasina to return to Bangladesh on Monday",
+              "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+            }
+          ]
+        },
+        {
+          "id": "global-2",
+          "neutralHeadline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "neutralSummary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad areaAn attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.The heavy toll comes amid a r",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "The Guardian",
+              "initials": "TG",
+              "domain": "theguardian.com",
+              "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+            },
+            {
+              "political": "left",
               "tone": "neutral",
-              "source": "CBS News",
-              "initials": "CN",
+              "source": "BBC",
+              "initials": "BBC",
+              "domain": "bbc.co.uk",
+              "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+            }
+          ]
+        },
+        {
+          "id": "global-3",
+          "neutralHeadline": "Peru mudslide death toll rises to 73",
+          "neutralSummary": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles along a highway around 1,400 kilometres southeast of Lima. According to official re",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "The Guardian",
+              "initials": "TG",
+              "domain": "theguardian.com",
+              "headline": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+            },
+            {
+              "political": "center",
+              "tone": "pessimistic",
+              "source": "France 24",
+              "initials": "F24",
+              "domain": "france24.com",
+              "headline": "Peru mudslide death toll rises to 73",
+              "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
+            }
+          ]
+        },
+        {
+          "id": "global-4",
+          "neutralHeadline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+          "neutralSummary": "Israeli fire kills at least 4 people in Gaza, and other Mideast news&nbsp;&nbsp;AP NewsIsraeli attacks on Gaza kill at least four Palestinians, wound girl&nbsp;&nbsp;Al JazeeraIsraeli strikes in Gaza kill eight people, Palestinian officials say&nbsp;&nbsp;Reuters4 reportedly killed in Gaza; IDF iden",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
+            },
+            {
+              "political": "center",
+              "tone": "pessimistic",
+              "source": "AP",
+              "initials": "AP",
               "domain": "news.google.com",
-              "headline": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
+              "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5"
+            },
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "Al Jazeera",
+              "initials": "AJ",
+              "domain": "aljazeera.com",
+              "headline": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+              "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "id": "global-5",
+          "neutralHeadline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "neutralSummary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall reports.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
             },
             {
               "political": "center",
@@ -33,22 +151,47 @@
               "source": "France 24",
               "initials": "F24",
               "domain": "france24.com",
-              "headline": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
-              "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Bloomberg",
-              "initials": "BB",
-              "domain": "bloomberg.com",
-              "headline": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce"
+              "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+              "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
             }
           ]
         },
         {
-          "id": "global-2",
+          "id": "global-6",
+          "neutralHeadline": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "neutralSummary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "France 24",
+              "initials": "F24",
+              "domain": "france24.com",
+              "headline": "US warship spotted off the coast of Cuba amid mounting tensions",
+              "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+            },
+            {
+              "political": "right",
+              "tone": "pessimistic",
+              "source": "Fox News",
+              "initials": "FN",
+              "domain": "foxnews.com",
+              "headline": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+              "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "NY Post",
+              "initials": "NYP",
+              "domain": "nypost.com",
+              "headline": "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast",
+              "url": "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/"
+            }
+          ]
+        },
+        {
+          "id": "global-7",
           "neutralHeadline": "At least 14 die in retirement home fire in Brazil",
           "neutralSummary": "Christmas Day blaze that injured eight others under investigation by local authoritiesAt least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said.The Santa Catarina military fire department said it responded to the Ch",
           "versions": [
@@ -67,140 +210,13 @@
               "source": "BBC",
               "initials": "BBC",
               "domain": "bbc.co.uk",
-              "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
+              "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
               "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Al Jazeera",
-              "initials": "AJ",
-              "domain": "aljazeera.com",
-              "headline": "At least 14 people killed in retirement home fire in southern Brazil",
-              "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
             }
           ]
         },
         {
-          "id": "global-3",
-          "neutralHeadline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-          "neutralSummary": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message&nbsp;&nbsp;AP NewsSee more headlines & perspectives on Google News",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "bbc.co.uk",
-              "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-              "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-              "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "AP",
-              "initials": "AP",
-              "domain": "news.google.com",
-              "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "global-4",
-          "neutralHeadline": "US warship spotted near Cuba as military tensions escalate",
-          "neutralSummary": "US Navy warship Hershel &quot;Woody&quot; Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "Al Jazeera",
-              "initials": "AJ",
-              "domain": "aljazeera.com",
-              "headline": "US warship spotted near Cuba as military tensions escalate",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Fox News",
-              "initials": "FN",
-              "domain": "foxnews.com",
-              "headline": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-              "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount"
-            },
-            {
-              "political": "right",
-              "tone": "pessimistic",
-              "source": "NY Post",
-              "initials": "NYP",
-              "domain": "nypost.com",
-              "headline": "US warship spotted off Cuba over Christmas amid potential military strike",
-              "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/"
-            }
-          ]
-        },
-        {
-          "id": "global-5",
-          "neutralHeadline": "Boko Haram attack kills more than 50 Chadian soldiers",
-          "neutralSummary": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "The Guardian",
-              "initials": "TG",
-              "domain": "theguardian.com",
-              "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-            },
-            {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "France 24",
-              "initials": "F24",
-              "domain": "france24.com",
-              "headline": "Boko Haram attack kills more than 50 Chadian soldiers",
-              "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-            }
-          ]
-        },
-        {
-          "id": "global-6",
-          "neutralHeadline": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-          "neutralSummary": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "The Guardian",
-              "initials": "TG",
-              "domain": "theguardian.com",
-              "headline": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "France 24",
-              "initials": "F24",
-              "domain": "france24.com",
-              "headline": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-              "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
-            }
-          ]
-        },
-        {
-          "id": "global-7",
+          "id": "global-8",
           "neutralHeadline": "China reportedly considering rare earth export ban after US curbs on AI chips",
           "neutralSummary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.China is al",
           "versions": [
@@ -225,52 +241,27 @@
           ]
         },
         {
-          "id": "global-8",
-          "neutralHeadline": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
-          "neutralSummary": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country&nbsp;&nbsp;AP NewsSheikh Hasina plans to return to Bangladesh on December 28&nbsp;&nbsp;DW.comOusted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks&nbsp;&nbsp;CNNBangladesh’s ousted leader H",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "bbc.co.uk",
-              "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-              "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "AP",
-              "initials": "AP",
-              "domain": "news.google.com",
-              "headline": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
-            }
-          ]
-        },
-        {
           "id": "global-9",
-          "neutralHeadline": "Japan defense minister admits communication failures as army death scandal widens - ABC News",
-          "neutralSummary": "Japan defense minister admits communication failures as army death scandal widens&nbsp;&nbsp;ABC News - Breaking News, Latest News and VideosSee more headlines & perspectives on Google News",
+          "neutralHeadline": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+          "neutralSummary": "Pope Leo sounded the alarm about artificial intelligence in a Christmas sermon.",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "BBC",
-              "initials": "BBC",
-              "domain": "bbc.co.uk",
-              "headline": "Japan's defence minister admits communication failures in soldier's death",
-              "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+              "source": "HuffPost",
+              "initials": "HP",
+              "domain": "huffpost.com",
+              "headline": "Pope Leo Issues Christmas 'Wake-up' Call Over AI And Global Wars",
+              "url": "https://www.huffpost.com/entry/pope-leo-ai-ukraine-gaza_n_6b2eb9bbe4b0a3316b864772"
             },
             {
-              "political": "center",
+              "political": "left",
               "tone": "pessimistic",
-              "source": "Breaking News, Latest News and Videos",
-              "initials": "BN",
+              "source": "The Guardian",
+              "initials": "TG",
               "domain": "news.google.com",
-              "headline": "Japan defense minister admits communication failures as army death scandal widens - ABC News",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnZSWW9kaFhrYTVhVTlVYjlZeW5yR3Iya3R1X1FSeDRPTHh4b2pYS1lHRjlvcXVrbi0wRk5neDNQMmlpYmpvbzhSN3huaUtLQUl3NEhhTEhjQndXcDhHNGNkYjdsS2xBOEhiWVZPek5Jbkw1c094cGFISm4xOGpBUm9OWWs4U3FWSE9sOFlOREdtWnVKZDJxai12Y29vNG5DVzhQZk42RlNZdDZBb0RiWVY5YlplUVVK0gG-AUFVX3lxTE1rOVFuVmRpM25lX1Q3SnpYQTVEemZ2Q0N0QldVVTlZWUtvaDl5S2hyVC16T1FtdDNlWjd4dVVYdjVhN2MtRmIxZGdsN1REcmhPb2ZhZFNVdzdhNzM2MzdvUlE1VmxqSHRGb2YyaVlNRGFYOUlWQmlZTU9QUHR3TlJHaDlZNkZMekhlUUtTMlpiYTg3Y3NfUmVadFA3ZzJJM3lXczZhLWRnTmFQMWVRODUzV0ZOUXNJYXBIamVCUUE?oc=5"
+              "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5"
             }
           ]
         }
@@ -281,6 +272,49 @@
       "stories": [
         {
           "id": "us-1",
+          "neutralHeadline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "neutralSummary": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1&nbsp;&nbsp;AP NewsSee more headlines & perspectives on Google News",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "AP",
+              "initials": "AP",
+              "domain": "news.google.com",
+              "headline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "The Hill",
+              "initials": "TH",
+              "domain": "thehill.com",
+              "headline": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+              "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Daily Wire",
+              "initials": "DW",
+              "domain": "dailywire.com",
+              "headline": "Russia Renews Strikes On Kyiv Immediately After Christmas Truce Ends",
+              "url": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends"
+            }
+          ]
+        },
+        {
+          "id": "us-2",
           "neutralHeadline": "Trump Says Cuba In 'Weakened State' Amid Swirling Reports Of Military Planning",
           "neutralSummary": "“We’ll see what happens,” the president told reporters.",
           "versions": [
@@ -301,22 +335,54 @@
               "domain": "vox.com",
               "headline": "Will Trump close the year with Cuba?",
               "url": "https://www.vox.com/the-logoff-newsletter-trump/515749/trump-cuba-guantanamo-venezuela-playbook"
-            },
-            {
-              "political": "right",
-              "tone": "pessimistic",
-              "source": "NY Post",
-              "initials": "NYP",
-              "domain": "nypost.com",
-              "headline": "US warship spotted off Cuba over Christmas amid potential military strike",
-              "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/"
             }
           ]
         },
         {
-          "id": "us-2",
-          "neutralHeadline": "China warns of \"chaos\" if Trump signs chip exports bill",
-          "neutralSummary": "China warns of \"chaos\" if Trump signs chip exports bill&nbsp;&nbsp;AxiosSee more headlines & perspectives on Google News",
+          "id": "us-3",
+          "neutralHeadline": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+          "neutralSummary": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "New York Times",
+              "initials": "NYT",
+              "domain": "nytimes.com",
+              "headline": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+              "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html"
+            }
+          ]
+        },
+        {
+          "id": "us-4",
+          "neutralHeadline": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
+          "neutralSummary": "Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "New York Times",
+              "initials": "NYT",
+              "domain": "nytimes.com",
+              "headline": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
+              "url": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Washington Examiner",
+              "initials": "WE",
+              "domain": "washingtonexaminer.com",
+              "headline": "Lawmakers from both parties oppose military operation against Cuba",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/"
+            }
+          ]
+        },
+        {
+          "id": "us-5",
+          "neutralHeadline": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”",
+          "neutralSummary": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”&nbsp;&nbsp;24/7 Wall St.China warns of \"chaos\" if Trump signs chip exports bill&nbsp;&nbsp;AxiosTrump says he’ll sign bill restricting export of advanced chips&nbsp;&nbsp;CNNTrump says he'll sign chip export control",
           "versions": [
             {
               "political": "left",
@@ -328,29 +394,20 @@
               "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
             },
             {
-              "political": "left",
-              "tone": "neutral",
-              "source": "NPR",
-              "initials": "NPR",
-              "domain": "npr.org",
-              "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-            },
-            {
               "political": "center",
-              "tone": "neutral",
-              "source": "Axios",
-              "initials": "AX",
+              "tone": "pessimistic",
+              "source": "24/7 Wall St.",
+              "initials": "2W",
               "domain": "news.google.com",
-              "headline": "China warns of \"chaos\" if Trump signs chip exports bill",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+              "headline": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.”",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWRHSmstS045TDR1SU5jSHNDX0NMVE1kLWpia0lmV19yZ0QyMDBTU3pqOURCazBKT3kxZ1VOX19OVHdoZkwzUmdjZzlHNnE4dmJMX2hieGx2UlRuNnlCLXAyeEhpelQ0UVQwamhMYTc0VnlXTXRoZEp5NERWNExtd25jdEwwZmQ0Qk9sNnJDcGFVeTdyZF96ZEROSjJMQld0Z3ZsemJGUEJXZEhXTzJOTVItOGJOd1hfUFh2SHZn?oc=5"
             }
           ]
         },
         {
-          "id": "us-3",
-          "neutralHeadline": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-          "neutralSummary": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp&nbsp;&nbsp;AP NewsWinter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers&nbsp;&nbsp;CBS NewsFlights canceled and thousands without power as storms stretch into Christmas Day&nbsp;&nbsp;NBC",
+          "id": "us-6",
+          "neutralHeadline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+          "neutralSummary": "Israeli fire kills at least 4 people in Gaza, and other Mideast news&nbsp;&nbsp;AP NewsSee more headlines & perspectives on Google News",
           "versions": [
             {
               "political": "left",
@@ -358,8 +415,8 @@
               "source": "NPR",
               "initials": "NPR",
               "domain": "npr.org",
-              "headline": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-              "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+              "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
             },
             {
               "political": "center",
@@ -367,24 +424,40 @@
               "source": "AP",
               "initials": "AP",
               "domain": "news.google.com",
-              "headline": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
-              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "The Hill",
-              "initials": "TH",
-              "domain": "thehill.com",
-              "headline": "Winter storms disrupt Christmas travel",
-              "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
+              "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5"
             }
           ]
         },
         {
-          "id": "us-4",
-          "neutralHeadline": "This Christmas, remember children in Ukraine and in detention centers",
-          "neutralSummary": "Christmas is a season of hope, but the world is crawling with the malice of the wicked.",
+          "id": "us-7",
+          "neutralHeadline": "Boko Haram attack kills dozens of Chadian soldiers",
+          "neutralSummary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "NPR",
+              "initials": "NPR",
+              "domain": "npr.org",
+              "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+              "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+            },
+            {
+              "political": "right",
+              "tone": "neutral",
+              "source": "Washington Examiner",
+              "initials": "WE",
+              "domain": "washingtonexaminer.com",
+              "headline": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+              "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/"
+            }
+          ]
+        },
+        {
+          "id": "us-8",
+          "neutralHeadline": "Ahead of 2028, Vance navigates the VP trap",
+          "neutralSummary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
           "versions": [
             {
               "political": "left",
@@ -392,160 +465,24 @@
               "source": "NPR",
               "initials": "NPR",
               "domain": "npr.org",
-              "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-              "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-            },
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "The Guardian",
-              "initials": "TG",
-              "domain": "news.google.com",
-              "headline": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "The Hill",
-              "initials": "TH",
-              "domain": "thehill.com",
-              "headline": "This Christmas, remember children in Ukraine and in detention centers",
-              "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/"
-            }
-          ]
-        },
-        {
-          "id": "us-5",
-          "neutralHeadline": "“Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message",
-          "neutralSummary": "“Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message&nbsp;&nbsp;Yahoo SportsTrump shares Christmas message on crime, midterm losses&nbsp;&nbsp;The HillTrump posts Christmas message focused on crime, immigration and the midterm elections&nbsp;&nbsp;NBC NewsTrum",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Yahoo Sports",
-              "initials": "YS",
-              "domain": "news.google.com",
-              "headline": "“Disgusting” – Martina Navratilova Reacts To President Donald Trump’s Long Christmas Message",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcml4d3ZSWGdpYk54M2RKTlNaNEY3aktJMUpuVVhVR0lpTVdJUGJBaE1ma0RPU1RSZm9WRm5yMFZCTzhrSVRNUk0waFlyaC11NmNuajduTTNYdUowVW9ONjNvU0VpaGlaNTJzRm5YaS1EV2Y0bV8zR0pqb29lS3VDS200VTBaOTM5OTdwSmRxLTRxVXlTd1hlYTd5b0NjOTJBZjJueGRn?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "The Hill",
-              "initials": "TH",
-              "domain": "thehill.com",
-              "headline": "Trump shares Christmas message on crime, midterm losses",
-              "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Washington Examiner",
-              "initials": "WE",
-              "domain": "washingtonexaminer.com",
-              "headline": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
-              "url": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/"
-            }
-          ]
-        },
-        {
-          "id": "us-6",
-          "neutralHeadline": "The Jewish roots of your favorite Christmas music",
-          "neutralSummary": "If you’ve been longing for a white Christmas, listening for silver bells, or even roasting chestnuts on an open fire this holiday season, you might be surprised to learn that all of those Christmas songs have one big thing in common: their Jewish composers. In fact, much of the Christmas music that",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Vox",
-              "initials": "VOX",
-              "domain": "vox.com",
-              "headline": "The Jewish roots of your favorite Christmas music",
-              "url": "https://www.vox.com/podcasts/515553/christmas-music-jewish-composers-history"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Daily Wire",
-              "initials": "DW",
-              "domain": "dailywire.com",
-              "headline": "The Secret Conservative Side Of Your Favorite Christmas Classics",
-              "url": "https://www.dailywire.com/news/the-racist-christmas-banger-worth-turning-up"
-            }
-          ]
-        },
-        {
-          "id": "us-7",
-          "neutralHeadline": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
-          "neutralSummary": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says&nbsp;&nbsp;CBS NewsRussia Hammers Kyiv Minutes After Cease-Fire Ends&nbsp;&nbsp;The New York TimesUkraine: Russian missiles hit Kyiv as Christmas truce ends&nbsp;&nbsp;DW.comRussian missiles and drones pummel Ukraine as Chr",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "CBS News",
-              "initials": "CN",
-              "domain": "news.google.com",
-              "headline": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Washington Examiner",
-              "initials": "WE",
-              "domain": "washingtonexaminer.com",
-              "headline": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
-              "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/"
-            }
-          ]
-        },
-        {
-          "id": "us-8",
-          "neutralHeadline": "US warship spotted off Cuba as fears of military strike mount",
-          "neutralSummary": "US warship spotted off Cuba as fears of military strike mount&nbsp;&nbsp;ReutersUS warship spotted off Cuban coast as fears of strike grow&nbsp;&nbsp;Al JazeeraCuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options&nbsp;&nbsp;The HillCuba Is Bracing for Possible U.S. St",
-          "versions": [
-            {
-              "political": "right",
-              "tone": "pessimistic",
-              "source": "Fox News",
-              "initials": "FN",
-              "domain": "news.google.com",
-              "headline": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMV9ITVpKdlVZOFd1ay1OWWk5aS10MXNPVWctanM2cHV0S0ZpQ0xfOVZPX1hCYWpWM0ZnUXJ5N202WHZfT1lRYThvbHowTDJFUnpCMksteWdDTXRNZHVJS3lHdnZFa0lfV0lqYk9NVHdWbng4WmdwLVVjWXpjU3hWLTFzYnlmZ2VVYkU5ekcwa0JsV1pSbmpYQS1LeEFkaHA1OXdwX3Qwc2LSAa4BQVVfeXFMUEZFWlBkZHhIVkZuangwNzNHUmpWMEt2a3dPSFVuRFRJWEx6amt1YklUWHNYR0F3WW5Bc01KaGhPN1NRYm1SaDFBLTZtSnBLMTA0MVJ4MFZLcHBoQUN0UG56dFVNMEN5c1FKQlA1cjduMm02T284N2Q1X2d6cHB0TnROYmdOUGdxMGhMVjlEN2VfYzZYNGFlQ3lzVndWWHE1c2FxV0hoakdXcjFMVkh3?oc=5"
-            },
-            {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "Reuters",
-              "initials": "R",
-              "domain": "news.google.com",
-              "headline": "US warship spotted off Cuba as fears of military strike mount",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+              "headline": "Ahead of 2028, Vance navigates the VP trap",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
             }
           ]
         },
         {
           "id": "us-9",
-          "neutralHeadline": "The 3 Trump projects at the center of a legal fight with DC",
-          "neutralSummary": "The National Capital Planning Commission (NCPC) is racing toward a New Year’s Eve vote on several of President Trump’s renovation projects in the nation’s capital.&#160;&#160; That’s much to the dismay of local leaders who claim the commission is unlawfully trying to fast track approval before Repub",
+          "neutralHeadline": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+          "neutralSummary": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba&nbsp;&nbsp;The HillUS warship spotted off Cuba as fears of military strike mount&nbsp;&nbsp;ReutersTrump aides ramp up Cuba rhetoric as U.S. calls military movement routine&nbsp;&nbsp;The Washington PostU.S. Navy",
           "versions": [
             {
               "political": "center",
               "tone": "neutral",
               "source": "The Hill",
               "initials": "TH",
-              "domain": "thehill.com",
-              "headline": "The 3 Trump projects at the center of a legal fight with DC",
-              "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/"
-            },
-            {
-              "political": "right",
-              "tone": "neutral",
-              "source": "Fox News",
-              "initials": "FN",
-              "domain": "foxnews.com",
-              "headline": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
-              "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer"
+              "domain": "news.google.com",
+              "headline": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5"
             }
           ]
         }
@@ -556,8 +493,56 @@
       "stories": [
         {
           "id": "singapore-1",
+          "neutralHeadline": "‘If you take good care of your tools, they will take good care of you too’: Indian zi char chef",
+          "neutralSummary": "Parathkumar had no formal experience in Chinese cuisine before joining Enjoy Eating House and Bar.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Straits Times",
+              "initials": "ST",
+              "domain": "straitstimes.com",
+              "headline": "‘If you take good care of your tools, they will take good care of you too’: Indian zi char chef",
+              "url": "https://www.straitstimes.com/singapore/parathkumar-33-indian-zi-char-chef-at-the-canteen-by-enjoy"
+            }
+          ]
+        },
+        {
+          "id": "singapore-2",
+          "neutralHeadline": "Bus driver who died after CTE rampage was father of two young children, supported son with autism",
+          "neutralSummary": "His family members said they were unaware of his history of mental illness.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Straits Times",
+              "initials": "ST",
+              "domain": "straitstimes.com",
+              "headline": "Bus driver who died after CTE rampage was father of two young children, supported son with autism",
+              "url": "https://www.straitstimes.com/singapore/bus-driver-who-died-after-cte-rampage-was-father-of-two-young-children-supported-son-with-autism"
+            }
+          ]
+        },
+        {
+          "id": "singapore-3",
+          "neutralHeadline": "3 taken to hospital after Sembawang accident between motorcycle and pedestrian",
+          "neutralSummary": "Police investigations are ongoing.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Straits Times",
+              "initials": "ST",
+              "domain": "straitstimes.com",
+              "headline": "3 taken to hospital after Sembawang accident between motorcycle and pedestrian",
+              "url": "https://www.straitstimes.com/singapore/3-taken-to-hospital-after-sembawang-accident-between-motorcycle-and-pedestrian"
+            }
+          ]
+        },
+        {
+          "id": "singapore-4",
           "neutralHeadline": "Cheers as three new MRT stations open in the east, marking completion of TEL",
-          "neutralSummary": "The new stations are expected to make travel between the east, the city centre, and the north more convenient.",
+          "neutralSummary": "The new stations will make travel between the east, the city centre and the north more convenient.",
           "versions": [
             {
               "political": "center",
@@ -567,11 +552,20 @@
               "domain": "straitstimes.com",
               "headline": "Cheers as three new MRT stations open in the east, marking completion of TEL",
               "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "CNA",
+              "initials": "CNA",
+              "domain": "news.google.com",
+              "headline": "Bedok South, Xilin and Sungei Bedok MRT stations open to cheers on Boxing Day",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2tSQktxbW56Sk85dlpSMnI1dUViRnFoUldXbndmaEZWVkdmLXY3Q1U0cC1zLWFkYnBKRm40ejBLQ3NTRHNjWWVTTUVJS2NDZUMzU1FoczJaYUUwLU5KeWNKdWVzTVpIcjlORmFmRzM5eTNaWUxlM2dzUTJ3Yngwd25BcTFpMmJIbmFnVVJfVVZ4c19kUXNLNndwOTlIVW8?oc=5"
             }
           ]
         },
         {
-          "id": "singapore-2",
+          "id": "singapore-5",
           "neutralHeadline": "Grace Fu turns news anchor for flood prevention tips",
           "neutralSummary": "She urged the public to be informed and know what to do when the heavy rain comes.",
           "versions": [
@@ -587,82 +581,9 @@
           ]
         },
         {
-          "id": "singapore-3",
-          "neutralHeadline": "Mount Alvernia hospital experiencing IT security incident",
-          "neutralSummary": "The hospital said it is investigating the matter.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "Mount Alvernia hospital experiencing IT security incident",
-              "url": "https://www.straitstimes.com/singapore/mount-alvernia-hospital-experiencing-it-security-incident"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "CNA",
-              "initials": "CNA",
-              "domain": "news.google.com",
-              "headline": "Mount Alvernia Hospital investigating 'IT security incident'",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmZWdjZGZUFlckhCSVFCc2RBdTcydzIxSGNaZXQtTm5fRjJZTnFjOTViOW5VekctaUU3RmtWeE5HQ3FVZlNUT0dtNVZuOE12QXd6TGFLUV92d2JRTU1NQnJ3SUxGMXoxUjk2SV8tZDRhXzhyU3h3d055Vkk2RFU4TFhSTVdvWUF2SEhiaUk5OWlvd0xRUjhMeEVn?oc=5"
-            }
-          ]
-        },
-        {
-          "id": "singapore-4",
-          "neutralHeadline": "‘Christmas reunion’: Jasmin Lau celebrates return of son’s purple penguin plushie",
-          "neutralSummary": "The toy had vanished a few weeks ago somewhere in Changi Airport or Jewel Changi Airport.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "‘Christmas reunion’: Jasmin Lau celebrates return of son’s purple penguin plushie",
-              "url": "https://www.straitstimes.com/singapore/christmas-reunion-jasmin-lau-celebrates-return-of-sons-purple-penguin-plushie"
-            }
-          ]
-        },
-        {
-          "id": "singapore-5",
-          "neutralHeadline": "One person taken to hospital after house fire at Lentor",
-          "neutralSummary": "Upon arrival, SCDF officers found items in the unit’s second-floor common area burning.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "One person taken to hospital after house fire at Lentor",
-              "url": "https://www.straitstimes.com/singapore/one-person-taken-to-hospital-after-house-fire-at-lentor"
-            }
-          ]
-        },
-        {
           "id": "singapore-6",
-          "neutralHeadline": "Man, 25, arrested after being seen carrying cleaver in Boon Lay",
-          "neutralSummary": "Police said no injuries were reported.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Straits Times",
-              "initials": "ST",
-              "domain": "straitstimes.com",
-              "headline": "Man, 25, arrested after being seen carrying cleaver in Boon Lay",
-              "url": "https://www.straitstimes.com/singapore/man-25-arrested-after-being-seen-carrying-cleaver-in-boon-lay"
-            }
-          ]
-        },
-        {
-          "id": "singapore-7",
-          "neutralHeadline": "Commentary: Luxury needs to shrink or die in new China",
-          "neutralSummary": "Big Bling has to figure out how to deal with thrifty Chinese customers and muscular local rivals, say Juliana Liu and Andrea Felsted for Bloomberg Opinion.",
+          "neutralHeadline": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
+          "neutralSummary": "Hasina said she would not be deterred by a death warrant, but the government has dismissed her plan as political theatre.",
           "versions": [
             {
               "political": "center",
@@ -670,24 +591,8 @@
               "source": "CNA",
               "initials": "CNA",
               "domain": "channelnewsasia.com",
-              "headline": "Commentary: Luxury needs to shrink or die in new China",
-              "url": "https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846"
-            }
-          ]
-        },
-        {
-          "id": "singapore-8",
-          "neutralHeadline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-          "neutralSummary": "Bangladesh tightens border and airport security as Sheikh Hasina plans a return from India despite a death sentence and fresh unrest fears.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "CNA",
-              "initials": "CNA",
-              "domain": "channelnewsasia.com",
-              "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-              "url": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071"
+              "headline": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
+              "url": "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521"
             },
             {
               "political": "left",
@@ -701,9 +606,9 @@
           ]
         },
         {
-          "id": "singapore-9",
-          "neutralHeadline": "Asian markets mixed as US-China trade truce offsets chip tensions",
-          "neutralSummary": "Asian markets mixed as US-China trade truce offsets chip tensions",
+          "id": "singapore-7",
+          "neutralHeadline": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
+          "neutralSummary": "The Philippines had reiterated its claim over parts of Sabah after seven Filipinos were sentenced to jail in Lahad Datu for firearms and immigration offences.&nbsp;",
           "versions": [
             {
               "political": "center",
@@ -711,8 +616,40 @@
               "source": "CNA",
               "initials": "CNA",
               "domain": "channelnewsasia.com",
-              "headline": "Asian markets mixed as US-China trade truce offsets chip tensions",
-              "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811"
+              "headline": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
+              "url": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421"
+            }
+          ]
+        },
+        {
+          "id": "singapore-8",
+          "neutralHeadline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+          "neutralSummary": "Immigration officers had to clear travellers manually after a major system outage affected almost all of Malaysia’s 114 immigration checkpoints on Saturday morning.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "CNA",
+              "initials": "CNA",
+              "domain": "channelnewsasia.com",
+              "headline": "Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border",
+              "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
+            }
+          ]
+        },
+        {
+          "id": "singapore-9",
+          "neutralHeadline": "Commentary: Luxury needs to shrink or die in new China",
+          "neutralSummary": "Big Bling has to figure out how to deal with thrifty Chinese customers and muscular local rivals, say Juliana Liu and Andrea Felsted for Bloomberg Opinion.",
+          "versions": [
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "CNA",
+              "initials": "CNA",
+              "domain": "channelnewsasia.com",
+              "headline": "Commentary: Luxury needs to shrink or die in new China",
+              "url": "https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846"
             }
           ]
         }
@@ -723,17 +660,17 @@
       "stories": [
         {
           "id": "india-1",
-          "neutralHeadline": "Chandigarh municipal election results LIVE: BJP wins 14 wards; Congress bags 12, AAP wins 2 of 35",
-          "neutralSummary": "Chandigarh municipal election results LIVE: At 75.3%, Chandigarh recorded its highest-ever voter turnout during the Municipal Corporation elections held on Wednesday. The city, where polling participation has generally remained between 55% and 60%.",
+          "neutralHeadline": "Congress names 11 candidates for Goa polls; retains 3 sitting MLAs",
+          "neutralSummary": "Goa has 40 assembly seats while a Union government law mandating seats be reserved for scheduled tribes communities remains contested before the High Court",
           "versions": [
             {
               "political": "left",
-              "tone": "optimistic",
+              "tone": "neutral",
               "source": "The Hindu",
               "initials": "TH",
               "domain": "thehindu.com",
-              "headline": "Chandigarh Municipal poll results: BJP wins 12 wards, Congress bags eight; AAP wins one",
-              "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece"
+              "headline": "Congress announces first list of 11 candidates for 2027 Goa Assembly polls",
+              "url": "https://www.thehindu.com/news/national/goa/congress-announces-first-list-of-11-candidates-for-2027-goa-assembly-polls/article71859903.ece"
             },
             {
               "political": "left",
@@ -741,33 +678,24 @@
               "source": "NDTV",
               "initials": "NDTV",
               "domain": "ndtv.com",
-              "headline": "Chandigarh Civic Poll Results Today, All Eyes On AAP-BJP-Congress 3-Way Fight",
-              "url": "https://www.ndtv.com/chandigarh-news/chandigarh-civic-poll-results-today-all-eyes-on-aap-bjp-congress-3-way-fight-12513867#publisher=newsstand"
+              "headline": "BJP Names 9 Candidates For UP Legislative Council Polls",
+              "url": "https://www.ndtv.com/india-news/bjp-finalises-names-of-9-candidates-for-up-legislative-council-polls-12514840#publisher=newsstand"
             },
             {
               "political": "center",
-              "tone": "optimistic",
+              "tone": "neutral",
               "source": "Hindustan Times",
               "initials": "HT",
               "domain": "hindustantimes.com",
-              "headline": "Chandigarh municipal election results LIVE: BJP wins 14 wards; Congress bags 12, AAP wins 2 of 35",
-              "url": "https://www.hindustantimes.com/india-news/chandigarh-municipal-corporation-election-result-live-vote-counting-today-bjp-congress-aap-in-contest-across-35-wards-101798252792082.html"
-            },
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "Indian Express",
-              "initials": "IE",
-              "domain": "news.google.com",
-              "headline": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
-              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWDJSNWdubU1sZzh4UHh5bGJ3UUZPSUw1YWtVQTdaQU95a1ZScU5QUExIMFE3QlRxbTRMeGxwV0VXQmM5aUlYUzJWMFluY0YzYS1EWlEtel9OTG5NRVpGcEFielFua3h3ZmZwUXd6THl6S1JNYWkzVFRxamQ0dDhqV28tUTNiX2dJR3NELXBYamFFdEhtbHQ3NHJ3T00wWTRaRWVEU3MtcFdvMWNBY3drdkhUREtyRTJrdFdVQWdXT3NaZWNmbWtKSzB0NFJCa3ZkZ0hTOW1XVDBsT2dTRjFWUFVadFMyai10QzNsWlp5MnQ4bnc?oc=5"
+              "headline": "Congress names 11 candidates for Goa polls; retains 3 sitting MLAs",
+              "url": "https://www.hindustantimes.com/india-news/congress-names-11-candidates-for-goa-polls-retains-3-sitting-mlas-101798297079942.html"
             }
           ]
         },
         {
           "id": "india-2",
-          "neutralHeadline": "\"Not Possible\": Bangladesh PM's Aide On Sheikh Hasina's Plan To Return Home Via Border",
-          "neutralSummary": "Sheikh Hasina is facing a death sentence in Bangladesh",
+          "neutralHeadline": "Kumbh Mela viral girl’s husband held in Keralam after parents allege forced marriage",
+          "neutralSummary": "Mohammed Farman Khan allegedly jumped out of an apartment window while trying to escape the police, suffering injuries in the fall.",
           "versions": [
             {
               "political": "left",
@@ -775,142 +703,158 @@
               "source": "NDTV",
               "initials": "NDTV",
               "domain": "ndtv.com",
-              "headline": "\"Not Possible\": Bangladesh PM's Aide On Sheikh Hasina's Plan To Return Home Via Border",
-              "url": "https://www.ndtv.com/world-news/sheikh-hasina-bangladesh-pm-tarique-rahmans-aide-on-awami-league-chiefs-new-return-date-political-bluff-12514077#publisher=newsstand"
+              "headline": "'She's A Minor, Forcibly Married': Husband Of Viral Kumbh Mela Girl Arrested",
+              "url": "https://www.ndtv.com/india-news/shes-a-minor-forcibly-married-husband-of-viral-kumbh-mela-girl-arrested-12515745#publisher=newsstand"
             },
             {
-              "political": "left",
+              "political": "center",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "news.google.com",
-              "headline": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTNzWWw0cUtYUnpxX1ZNa0g2UzdETGdVc2QyeWlFOXRla0Y3eVJqbnNpekIzODEwUHBLS1VRdTdPTGRDRWRIVUlsMUwtdjFmN3dBVmdDWmJHdGVNVVpZQ2VHcjU4NWV3TUIzdjlLUWgtMU40Znd3UndnMXdhajlaSGMtSXBfTDRDSlgzMHZ0Mm9sNWhvLVA1VEh2cUs2dEtsZXBZLXhybk1raF9xanJKbmtEMNIBugFBVV95cUxPR2dvYWt0VWk1dUwtelRGdUNBd3JURmI4bE9aWTRSTzl3eW45RlNLWnVIV3I2Yk9DeHE2ZXk1QS1Lbm84V2p5RWJUTndwemdLem51RHJjWFRiZUd6bGpJMHZoRkE4VVVPUzZjd2RvQndLaVZDMFFKUlg2dS1zSlg0QkJDYnJ6c1ZkbE1rd01qRjVhVDVlNEx1dGszMy1FVEZGVG5VTkdfZ0ZHQWRMeXRlWEdxcmFrZFVodEE?oc=5"
+              "source": "Hindustan Times",
+              "initials": "HT",
+              "domain": "hindustantimes.com",
+              "headline": "Kumbh Mela viral girl’s husband held in Keralam after parents allege forced marriage",
+              "url": "https://www.hindustantimes.com/india-news/kumbh-mela-viral-girl-s-husband-held-in-keralam-after-parents-allege-forced-marriage-101798299225978.html"
             },
             {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "Indian Express",
-              "initials": "IE",
+              "political": "center",
+              "tone": "neutral",
+              "source": "The News Minute",
+              "initials": "TN",
               "domain": "news.google.com",
-              "headline": "Fresh violence over Sheikh Hasina’s planned return leaves BNP activist dead in Bangladesh",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbk41ekhTckMzbWNqanpuSEhCdzdaU2RXQXdsNndLNTVGTFlMWi16TzRsM20zZ2ZCNjdRVjR4UGtVQ1pWcW8wV29iZE80N3dxZm5qYTluM09XZ3p0ZElCX0JaSzdGY2MzbTdnTFRENjBtdFYyRkFHMk43dkY2SkNqS3ZQbFFpTHlQMVRDa3lWY3BlNWdpYklLNllwSkRiSXFYenVXeV9oNXNqNUJFQV8tREN5aDBFbDhOVFdEMFRVWGdUcjFyY1dRSVBROXRwWFN3T1BJd0t30gHjAUFVX3lxTE5fSVRCMmZiemdjU1NVS3Ytano3WC11VXlOS0RSMTdOcHZhNzN4bGtYaC1CMW1aLUhxeE14LVNNdW8xT2hYMEdUY1FaNHpWV0dCbUFES1NBOC1KOWJucnc5aHZnMnFZX2ZTcVZ1a0Y2d2FQWDJuUFNXanNfQUxSQnRtX3I5WkV4N3h6RGxLQWNiNTgyWktWZ0lYRVg5bmtfdENMcUo3d3R0dGIwVkYxT2Nhd3ROUEl0ZkNLckl0anFCQUJqcVd5WUR1eUtRSGpkN1FQcy1XOFJPMVRiR3ZLOGNLWV8w?oc=5"
+              "headline": "‘Kumbh girl’ Monalisa’s husband Farman arrested by MP police in Keralam",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlZFdmRyaUE3YjZYODduZFpPWkZEMzdtSElGZXJNWldZc0QzYmNfcXBkWTFuQXRRQ1lOTUtWRzdpVV9Xakg0SzN2UmxoRVNqclUtc242dE1KbDY3ZHBMUzdOazI3TFRmSFRWZXYxVXhnQWpCZVMxZnljbXM2eTFJV01ONnF6MTd5cm5Ccmw0LVJxWW9kVjY4cjdOWTluLUJjVExmNHI5MUw?oc=5"
             }
           ]
         },
         {
           "id": "india-3",
-          "neutralHeadline": "Rohit Pawar calls meeting of NCP (SP) leaders who quit party over delimitation bill",
-          "neutralSummary": "Rohit Pawar quit as NCP (SP) state general secretary and frontal cells in-charge after the party backed the delimitation bill in Lok Sabha.",
+          "neutralHeadline": "Chandigarh Election Result 2026: Who is winning?",
+          "neutralSummary": "Chandigarh Election Result 2026: Who is winning?",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Rohit Pawar calls meeting of NCP(SP) leaders who quit over Delimitation Bill",
-              "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-calls-meeting-of-ncpsp-leaders-who-quit-over-delimitation-bill/article71858609.ece"
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Punjab Loading? What BJP's Chandigarh Election Win Says, And Does Not, About 2027 Assembly Polls",
+              "url": "https://www.ndtv.com/india-news/punjab-loading-what-bjps-chandigarh-municipal-election-win-says-about-2027-assembly-polls-in-punjab-12515513#publisher=newsstand"
             },
             {
               "political": "center",
               "tone": "neutral",
-              "source": "Hindustan Times",
-              "initials": "HT",
-              "domain": "hindustantimes.com",
-              "headline": "Rohit Pawar calls meeting of NCP (SP) leaders who quit party over delimitation bill",
-              "url": "https://www.hindustantimes.com/india-news/rohit-pawar-calls-meeting-of-ncp-sp-leaders-who-quit-party-over-delimitation-bill-101798267155913.html"
+              "source": "Economic Times",
+              "initials": "ET",
+              "domain": "economictimes.indiatimes.com",
+              "headline": "Chandigarh Election Result 2026: Who is winning?",
+              "url": "https://economictimes.indiatimes.com/news/new-updates/chandigarh-election-result-2026-bjp-vs-congress-vs-aap-who-is-winning-mc-nagar-nigam-chunav-check-full-winner-list/articleshow/137053805.cms"
             }
           ]
         },
         {
           "id": "india-4",
-          "neutralHeadline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
-          "neutralSummary": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
+          "neutralHeadline": "US Couple In Jaipur Ran Child Porn Racket, Lured Victims With Money, Chocolates",
+          "neutralSummary": "Both accused are residents of Texas, USA",
           "versions": [
             {
               "political": "left",
               "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
-              "url": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece"
-            },
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Times of India",
-              "initials": "TOI",
-              "domain": "timesofindia.indiatimes.com",
-              "headline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
-              "url": "https://timesofindia.indiatimes.com/india/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/articleshow/137056013.cms"
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "US Couple In Jaipur Ran Child Porn Racket, Lured Victims With Money, Chocolates",
+              "url": "https://www.ndtv.com/india-news/us-couple-in-jaipur-ran-child-porn-racket-lured-victims-with-money-chocolates-12515915#publisher=newsstand"
             }
           ]
         },
         {
           "id": "india-5",
-          "neutralHeadline": "'Coal mafia over workers' lives': Rahul slams BJP over Meghalaya mine blast",
-          "neutralSummary": "'Coal mafia over workers' lives': Rahul slams BJP over Meghalaya mine blast",
+          "neutralHeadline": "Three days after Coimbatore techie’s murder, her severed head found in lake",
+          "neutralSummary": "Three days after Coimbatore techie’s murder, her severed head found in lake&nbsp;&nbsp;The News Minute3 days after TN techie's beheading, her head found in lake&nbsp;&nbsp;Rediff.comCoimbatore woman’s beheading: What did the accused tell police during questioning?&nbsp;&nbsp;The Indian ExpressMother",
           "versions": [
             {
               "political": "left",
-              "tone": "pessimistic",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
-              "url": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece"
+              "tone": "neutral",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "3 Days After Coimbatore Techie's Murder, Her Head Found In Lake",
+              "url": "https://www.ndtv.com/india-news/coimbatore-techies-severed-head-recovered-from-lake-12515087#publisher=newsstand"
             },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "The News Minute",
+              "initials": "TN",
+              "domain": "news.google.com",
+              "headline": "Three days after Coimbatore techie’s murder, her severed head found in lake",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNS1ONDNnSUFUT0tWdjlKaGdoNnZWQ09PRDMzam81VjV5bXJQdzRGRTJEa3BrNTRYZmlGY2p5LWRUM0o4QWViTEpmVVIwRTNKR3NwMF9ZTUtQekdFdDJla0h6Tk5hUnJoT0g3SUlmREJwNTA4Q3hrZy0zNXRlNmh1X0F1Wm00aDkxa29SNzRiY2NmcmpXOWhUdDJxSGNyRm9ZeUtsOUZPY3ZCVDNOSlZQNThYTk8?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "india-6",
+          "neutralHeadline": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+          "neutralSummary": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%&nbsp;&nbsp;Fortune IndiaOver 90% Dip In H-1B Registrations By Infosys, TCS Amid US Visa Curbs&nbsp;&nbsp;NDTVInfosys, TCS H-1B registrations nosedive over 90% after US imposes steep fee despite rise in FY26 approvals&nbs",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Over 90% Dip In H-1B Registrations By Infosys, TCS Amid US Visa Curbs",
+              "url": "https://www.ndtv.com/world-news/over-90-dip-in-h-1b-registrations-by-infosys-tcs-amid-us-visa-curbs-12515553#publisher=newsstand"
+            },
+            {
+              "political": "center",
+              "tone": "neutral",
+              "source": "Fortune India",
+              "initials": "FI",
+              "domain": "news.google.com",
+              "headline": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLW5oYzkwWnVZRERoUGJlSkg0SFR3VDlLcFlVMXEwRC1kd0RHYkNkTjh2TWNDMHBqaVMyOXU3V21IU09wNHlaM21mODNhdEE1cUFJU3B6YVRaNkEzSHZwME55em9RN3k4aUZjcnZUSUZJa1F1YWtVMi1aR2hKSnJyZm1xRTdVZXFvQWFkdHlMQkpBRWtjOE9EMGJ6amtvbXlwbVNMTGxGTkVOTHJwNWtxd1pRRUd3TnRVM1AtTG1QX1U2djUx0gHSAUFVX3lxTE9aejBTOWZsY1ZvUzFXM1FkaTl0dG91elBDZ0pKejNsekFpZ1ZTaERkT1A2N1FuSkdzYkFHWHRtMVJqNG4tUF83eUpuOTIwNGZza1dQQzhnOVpxdFUwNlk5d05pZEstRjJWamthUFMtazU2ZFZoSWZ3Q1NoQW41dnpxdklFUzJvOTJYcFNnbzJyVVFLNmFYM0xEZlNDcjhNQXh1b2w5UWRDbXVnMTZuOFRzaUxobk1QbV9KaW5PeEpERTI1WUU4ZUZtTWE5MTJZbEw4Zw?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "india-7",
+          "neutralHeadline": "Opinion: Sheikh Hasina's Return Puts Bangladesh's Political Future On Knife's Edge",
+          "neutralSummary": "She also declared her readiness to participate in the legal process and face the consequences.",
+          "versions": [
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "NDTV",
+              "initials": "NDTV",
+              "domain": "ndtv.com",
+              "headline": "Opinion: Sheikh Hasina's Return Puts Bangladesh's Political Future On Knife's Edge",
+              "url": "https://www.ndtv.com/opinion/sheikh-hasinas-return-puts-bangladeshs-political-future-on-a-knife-edge-12514810#publisher=newsstand"
+            },
+            {
+              "political": "left",
+              "tone": "pessimistic",
+              "source": "Al Jazeera",
+              "initials": "AJ",
+              "domain": "news.google.com",
+              "headline": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYy1YM0Q1WWtBMTAtQUx0OXlVbmE2X2piSjU5QXkzaW03VW5qVklEeS1CUU80dUpkVFh1cFhvOURxRG5GclR3MXg0a09jT09LTmRzR0sxZ08zRFlyLU4yYkFOUGU3N2ZRd1B6dy1xRTIyTDVRMkI4V1F1UmI1Mm1qc2Y5YTFHc3A0WjJ3ejRWb2xDYWZkb2RUbTZ3a21PSDhHUFBZZGo4VVo1UE5MTHJwUDJNRdIBuAFBVV95cUxPbE9oRHVTaUdaVTN0NGRVaHpaWlMtY2RBRzhrUVVQQmdsRFdFdFRKWG0tRm82VWZCalBWQTYzanAwclZYNUdMUzl2Z3pfVnY5d3Fwa0ZDSUdMNGZmOXV0MnBGQzA2LVNWa2FUckxxN2lpTWpxVzJhTU84N203M0UycEdaU3BESUZ4LWliVmZ6ZFdWSnpaVGNSdEpVMFhkS0hRWHJaUEZJeWlxS2JNR0dxUV8zZDBCOXVf?oc=5"
+            }
+          ]
+        },
+        {
+          "id": "india-8",
+          "neutralHeadline": "US couple arrested in Jaipur for filming obscene videos of children",
+          "neutralSummary": "Jaipur police arrested an American couple accused of filming children at their rented home. Police said they allegedly lured local children with money and chocolates, recording objectionable videos. Children aged 14 to 15 were found at the house, where officers seized devices. Children told police t",
+          "versions": [
             {
               "political": "center",
               "tone": "neutral",
               "source": "Times of India",
               "initials": "TOI",
               "domain": "timesofindia.indiatimes.com",
-              "headline": "'Coal mafia over workers' lives': Rahul slams BJP over Meghalaya mine blast",
-              "url": "https://timesofindia.indiatimes.com/india/coal-mafia-over-workers-lives-rahul-slams-bjp-over-meghalaya-mine-blast-demands-arrests-of-mine-owners/articleshow/137054514.cms"
-            }
-          ]
-        },
-        {
-          "id": "india-6",
-          "neutralHeadline": "Rajasthan govt websites hit by suspected ransomware threat: CMO, state assembly sites inaccessible",
-          "neutralSummary": "Rajasthan's IT department said government websites and apps were being restored in phases amid cyberattacks targeting Microsoft-based platforms globally.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Several Rajasthan govt. websites remain inaccessible amid suspected ransomware threat",
-              "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece"
-            },
-            {
-              "political": "center",
-              "tone": "pessimistic",
-              "source": "Hindustan Times",
-              "initials": "HT",
-              "domain": "hindustantimes.com",
-              "headline": "Rajasthan govt websites hit by suspected ransomware threat: CMO, state assembly sites inaccessible",
-              "url": "https://www.hindustantimes.com/india-news/rajasthan-govt-websites-hit-by-suspected-ransomware-threat-cmo-state-assembly-sites-inaccessible-101798266851440.html"
-            }
-          ]
-        },
-        {
-          "id": "india-7",
-          "neutralHeadline": "Fifth accused in Milan Dhaba firing incident shot dead by cops in Haryana's Rohtak",
-          "neutralSummary": "Investigating Officer Jitendar said the police received information about the accused at around 5 am and attempted to intercept his vehicle.",
-          "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Hindu",
-              "initials": "TH",
-              "domain": "thehindu.com",
-              "headline": "Rohtak dhaba shootout incident accused killed in police encounter",
-              "url": "https://www.thehindu.com/news/national/haryana/rohtak-dhaba-shootout-incident-accused-killed-in-police-encounter/article71858553.ece"
+              "headline": "US couple arrested in Jaipur for filming obscene videos of children",
+              "url": "https://timesofindia.indiatimes.com/india/us-couple-arrested-in-jaipur-for-allegedly-filming-obscene-videos-of-children/articleshow/137067073.cms"
             },
             {
               "political": "center",
@@ -918,58 +862,33 @@
               "source": "Hindustan Times",
               "initials": "HT",
               "domain": "hindustantimes.com",
-              "headline": "Fifth accused in Milan Dhaba firing incident shot dead by cops in Haryana's Rohtak",
-              "url": "https://www.hindustantimes.com/india-news/fifth-accused-in-milan-dhaba-firing-incident-shot-dead-by-cops-in-haryana-rohtak-lovepreet-delhi-police-101798265500532.html"
-            }
-          ]
-        },
-        {
-          "id": "india-8",
-          "neutralHeadline": "4 tourists killed after boulder hits cab on Jammu-Srinagar highway; 3 killed in Gurez avalanche",
-          "neutralSummary": "One person is said to be missing, while at least seven houses have been damaged in the avalanche.",
-          "versions": [
-            {
-              "political": "center",
-              "tone": "neutral",
-              "source": "Hindustan Times",
-              "initials": "HT",
-              "domain": "hindustantimes.com",
-              "headline": "4 tourists killed after boulder hits cab on Jammu-Srinagar highway; 3 killed in Gurez avalanche",
-              "url": "https://www.hindustantimes.com/india-news/tourists-killed-boulder-hits-cab-jammu-srinagar-highway-gurez-avalanche-killed-injured-missing-kashmir-weather-snowfall-imd-western-disturbances-101798251723936.html"
-            },
-            {
-              "political": "left",
-              "tone": "pessimistic",
-              "source": "Indian Express",
-              "initials": "IE",
-              "domain": "news.google.com",
-              "headline": "Three killed, 7-year-old girl missing as avalanche hits village in J&K",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUlBWWVfdXlXQ1Uwakh3dUFPY3FDeFJkSU5Tbk5jRGh3bXB3SFhhdVZQZ3Q0WDlOQ1JKNW9ySk5tRUlDYWlVLUdxX3JvTEtDbExEVFZ0eHNFcmpMZXJaM2pPak5FdWdtaGZkT1EydWlzakNZUlpFa3NsZGFMZEtlY0tkaklLa2hhVUFWdlNic3NDZEZORzBxSlFEUC15NzNlelNmNjV2TnA5aHZObkp0N2o1eXZHMlJKOVBr0gHIAUFVX3lxTE91Mk1rLWgyUXZESk1lZHBBN1BYQ0t6S1NOOHdBX0xtaHhwYk9lTVJPVFBfeUVlVGI3Vkx0N3ptNVFybGNBWWdJMF9DckJ4ZXBsNlk4ZFV4aXdQYm5NQXZuOGpjdW5CcVN1OWswcTJvSkVkeU9PMXdrR3Rqd3NkTXZqRThzN0FyTXpGUk55YWEzNjFWd0xVSkUzVlFkRS1VM05HZzlXZnlBMXBuZ1pRU0V4SXNMV2h6Rm9Bcmg0SVRVOXlSamptTHRY?oc=5"
+              "headline": "US couple detained in Jaipur for sexual exploitation of children; cops seize objectionable videos",
+              "url": "https://www.hindustantimes.com/india-news/us-couple-detained-in-jaipur-for-sexual-exploitation-of-children-cops-seize-objectionable-videos-101798301958590.html"
             }
           ]
         },
         {
           "id": "india-9",
-          "neutralHeadline": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-          "neutralSummary": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
+          "neutralHeadline": "Meghalaya mine blast toll rises to 10",
+          "neutralSummary": "Meghalaya mine blast toll rises to 10",
           "versions": [
-            {
-              "political": "left",
-              "tone": "neutral",
-              "source": "The Guardian",
-              "initials": "TG",
-              "domain": "news.google.com",
-              "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5"
-            },
             {
               "political": "center",
               "tone": "neutral",
-              "source": "Bloomberg",
-              "initials": "BB",
-              "domain": "bloomberg.com",
-              "headline": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce"
+              "source": "Economic Times",
+              "initials": "ET",
+              "domain": "economictimes.indiatimes.com",
+              "headline": "Meghalaya mine blast toll rises to 10",
+              "url": "https://economictimes.indiatimes.com/news/india/assam-workers-toll-in-meghalaya-coal-mine-blast-rises-to-10-more-feared-trapped/articleshow/137065094.cms"
+            },
+            {
+              "political": "left",
+              "tone": "neutral",
+              "source": "The Hindu",
+              "initials": "TH",
+              "domain": "news.google.com",
+              "headline": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMnNFU3dGUXhPRWpYWGEwWTVjTDhpY3Myb1pGZHRNaUhaSi1QTkZsLVRJNkIwX3BjRFRZNldHc3l3VlgydHNfdnVSOTBoU1RDelpvY1cxZFYyb2NQWllhSUtmRXNoUFZnMF9QYU5ZazhmendmUlZXMzZTNHBLaWdrNTBJUEJlRGYtbUZzQUk0NDBvN2N1Q3lObWpTZ1h1WHk3NHZDZnZ5NVVCRnJNbFJid1JVaXZsRVNpdlRDV1lieFFqX0JMNl9RalNsc1R3VjhQSTk5dWlHZC1ma0hfQkItenEzckTSAesBQVVfeXFMUDRoWnRGcG5GbFFnWnE4aFY0SUIyakZmVWlYVE1BOGRtV2VKOTBxdm5rUmZGN3FpdE1GaHZqdVNkM19EVHVGMGtiSmRVbjJxNzE0WkU1Vktkb2R0Q0NEWEg2Q0FxMzdWZW14SmdaRzRjdmJ1aGtoZWdTR2NYTzAyMEExTG53N1Z2OWJFZTZDcjVtVzN0TlJXTlo3ZnBSUk5iVm1MU2JSVG1xSXU2V3Vobm10dXdmUUc2LWs4R0dtaXc0OGNFREM4N1dZd0N5dFJwR0EyeU4yTlplRWdQNXdzQUUxMTZ5TXA4QmNFMA?oc=5"
             }
           ]
         }
